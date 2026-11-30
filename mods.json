@@ -4577,6 +4577,1242 @@
     }
    ],
    "pacote": null
+  },
+  {
+   "id": "skyrim",
+   "nome": "The Elder Scrolls V: Skyrim",
+   "emoji": "🏔️",
+   "cor": "#4a6d8c",
+   "tid": "01000A10041EA000",
+   "resumo": "Mundo aberto nórdico: dragões, guildas, casas e casamento. No Switch é a Special Edition (1.5); a Anniversary traz ~74 Creations oficiais. Só entram mods SEM SKSE, DLL ou ENB.",
+   "dados": "Mods de PC: .esp/.esl + .bsa de mesmo nome em atmosphere/contents/01000A10041EA000/romfs/Data, registrados no Skyrim.ccc. Texturas reduzidas para 1K (Skyrim NX Toolkit). Guia: rentry.co/SkyrimNXModding. Todo texto de mod vem em inglês: entra na nossa fila de tradução.",
+   "mods": [
+    {
+     "n": 1,
+     "emoji": "🇧🇷",
+     "nome": "Tradução PT-BR do Texto",
+     "ganha": "Skyrim inteiro em português do Brasil: menus, livros, missões e falas (jogo base + 3 DLCs)",
+     "paga": "O Switch não tem PT-BR oficial: trabalho grande, feito por nós nos terminais",
+     "status": "ideia",
+     "ref": "nosso · Data/Strings (.STRINGS, .DLSTRINGS, .ILSTRINGS)",
+     "voto": ""
+    },
+    {
+     "n": 2,
+     "emoji": "🎙️",
+     "nome": "Dublagem PT-BR (DovahBR)",
+     "ganha": "Todas as falas principais dubladas em PT-BR, com o timbre das vozes originais (base + 3 DLCs)",
+     "paga": "TALVEZ · feita com IA: falas curtas às vezes com chiado ou sotaque de Portugal · 2,3 GB: dividir em 2 .bsa · conferir se o áudio do Switch é .xwm igual ao do PC",
+     "status": "ideia",
+     "ref": "PC · Nexus SSE 105861 · DovahBR (subiu: jvsrvictor)",
+     "voto": ""
+    },
+    {
+     "n": 3,
+     "emoji": "🩹",
+     "nome": "Correção da Dublagem (Moonody)",
+     "ganha": "Mais de 1.100 falas da dublagem consertadas",
+     "paga": "TALVEZ · precisa da dublagem do DovahBR",
+     "status": "ideia",
+     "ref": "PC · Nexus SSE 117781 · Moonody",
+     "voto": ""
+    },
+    {
+     "n": 4,
+     "emoji": "🔇",
+     "nome": "Áudios Limpos",
+     "ganha": "Tira o chiado das falas da dublagem PT-BR",
+     "paga": "TALVEZ · precisa da dublagem do DovahBR",
+     "status": "ideia",
+     "ref": "PC · Nexus SSE 174001",
+     "voto": ""
+    },
+    {
+     "n": 5,
+     "emoji": "🆕",
+     "nome": "Nova Dublagem PT-BR (Daniel9999s)",
+     "ganha": "Outro projeto de tradução + dublagem completas (abril de 2026)",
+     "paga": "TALVEZ · versão 1 · usar esta OU a do DovahBR, nunca as duas",
+     "status": "ideia",
+     "ref": "PC · Nexus SSE 178215 · Daniel9999s",
+     "voto": ""
+    },
+    {
+     "n": 6,
+     "emoji": "📦",
+     "nome": "Pacote Skyrim em Português",
+     "ganha": "Tudo junto: nosso texto + dublagem DovahBR + correção Moonody + Áudios Limpos + mods que já têm dublagem PT-BR",
+     "paga": "O mais pesado da lista: ~3 GB no cartão · só para uso pessoal (não redistribuir o áudio)",
+     "status": "ideia",
+     "ref": "nosso · junta os itens acima",
+     "voto": ""
+    },
+    {
+     "n": 7,
+     "emoji": "🌐",
+     "nome": "Mods em Português",
+     "ganha": "Todo mod desta lista com o texto traduzido para PT-BR",
+     "paga": "Cada mod entra na fila de tradução (mais trabalho por mod)",
+     "status": "ideia",
+     "ref": "nosso · .esp de cada mod",
+     "voto": ""
+    },
+    {
+     "n": 8,
+     "emoji": "🚪",
+     "nome": "Alternate Start - Live Another Life",
+     "ganha": "Pula a carroça de Helgen: começa numa cela e escolhe uma de dezenas de origens (náufrago, vampiro, nobre, ladrão...)",
+     "paga": "SERVE NO SWITCH · citar o .bsa dele no skyrim.ini",
+     "status": "ideia",
+     "ref": "PC · Nexus SSE 272 · Arthmoor",
+     "voto": ""
+    },
+    {
+     "n": 9,
+     "emoji": "🧭",
+     "nome": "Skyrim Unbound",
+     "ganha": "Começo livre já portado para Switch: dá para jogar até sem ser o Dragonborn",
+     "paga": "SERVE NO SWITCH (port pronto) · usar este OU o Alternate Start",
+     "status": "ideia",
+     "ref": "Switch · nexusmods.com/skyrimnintendoswitch (buscar \"Unbound\")",
+     "voto": ""
+    },
+    {
+     "n": 10,
+     "emoji": "🔧",
+     "nome": "Unofficial Skyrim Special Edition Patch (USSEP)",
+     "ganha": "Conserta milhares de erros de missão, item e NPC",
+     "paga": "TALVEZ · usar a versão que bate com o Skyrim 1.5 do Switch · citar o .bsa no skyrim.ini",
+     "status": "ideia",
+     "ref": "PC · Nexus SSE 266 · Arthmoor / Unofficial Patch Project",
+     "voto": ""
+    },
+    {
+     "n": 11,
+     "emoji": "🏠",
+     "nome": "Herança de Whiterun",
+     "ganha": "Começa o jogo dono da casa Breezehome, com Lydia de seguidora",
+     "paga": "A casa vem vazia, sem móveis",
+     "status": "ideia",
+     "ref": "nosso · script de começo (junto com o Alternate Start)",
+     "voto": ""
+    },
+    {
+     "n": 12,
+     "emoji": "🐱",
+     "nome": "Inigo",
+     "ganha": "Seguidor khajiit com mais de 7.000 falas, missão própria e comentários sobre quase tudo",
+     "paga": "SERVE NO SWITCH · fala em inglês (só o texto vira PT-BR)",
+     "status": "ideia",
+     "ref": "PC · Nexus SSE 1461 · Smartbluecat",
+     "voto": ""
+    },
+    {
+     "n": 13,
+     "emoji": "📚",
+     "nome": "Lucien",
+     "ganha": "Seguidor estudioso e engraçado, todo dublado, com missões e falas sobre o mundo",
+     "paga": "SERVE NO SWITCH (port pronto) · fala em inglês",
+     "status": "ideia",
+     "ref": "PC/Switch · Nexus (buscar \"Lucien\") · Joseph Russell",
+     "voto": ""
+    },
+    {
+     "n": 14,
+     "emoji": "😏",
+     "nome": "Sofia",
+     "ganha": "Seguidora debochada, toda dublada, comenta tudo",
+     "paga": "SERVE NO SWITCH · já tem dublagem PT-BR (Nexus SSE 108825)",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"Sofia follower\")",
+     "voto": ""
+    },
+    {
+     "n": 15,
+     "emoji": "🗡️",
+     "nome": "Kaidan 2",
+     "ganha": "Seguidor mercenário com missão longa e romance",
+     "paga": "TALVEZ · conferir se a versão nova não pede SKSE · dublagem PT-BR da Moonody",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"Kaidan\")",
+     "voto": ""
+    },
+    {
+     "n": 16,
+     "emoji": "👩",
+     "nome": "Vilja",
+     "ganha": "Seguidora com muita fala, humor e missões próprias",
+     "paga": "TALVEZ · precisa testar no Switch · fala em inglês",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"Vilja\") · Emma",
+     "voto": ""
+    },
+    {
+     "n": 17,
+     "emoji": "🗣️",
+     "nome": "Relationship Dialogue Overhaul (RDO)",
+     "ganha": "Seguidores e cônjuges do jogo ganham centenas de falas novas, ligadas à amizade com você",
+     "paga": "SERVE NO SWITCH · ~500 MB de voz",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"Relationship Dialogue Overhaul\")",
+     "voto": ""
+    },
+    {
+     "n": 18,
+     "emoji": "🧛",
+     "nome": "Serana Dialogue Add-On",
+     "ganha": "Serana ganha muitas falas novas e um romance completo",
+     "paga": "TALVEZ · conferir uma versão sem SKSE · 0,5 a 1 GB",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"Serana Dialogue Add-On\")",
+     "voto": ""
+    },
+    {
+     "n": 19,
+     "emoji": "👪",
+     "nome": "Hearthfire Multiple Adoptions",
+     "ganha": "Adotar mais crianças e ter mais camas nas casas",
+     "paga": "TALVEZ · precisa testar no Switch",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"Hearthfire Multiple Adoptions\") · Kalivore",
+     "voto": ""
+    },
+    {
+     "n": 20,
+     "emoji": "💍",
+     "nome": "Casamento Ampliado",
+     "ganha": "Casar com mais gente (Serana, Aela, seguidores novos); o cônjuge mora em qualquer casa sua e pode seguir você",
+     "paga": "O cônjuge pede um presente por mês do jogo (sem presente, fica emburrado 1 dia)",
+     "status": "ideia",
+     "ref": "nosso · .esp: falas de casamento + pacotes de IA",
+     "voto": ""
+    },
+    {
+     "n": 21,
+     "emoji": "🧒",
+     "nome": "Filhos Aprendizes",
+     "ganha": "Os filhos adotados aprendem um ofício e trazem presentes (poções, flechas, ingredientes)",
+     "paga": "Pedem um brinquedo novo de vez em quando",
+     "status": "ideia",
+     "ref": "nosso · .esp: falas das crianças",
+     "voto": ""
+    },
+    {
+     "n": 22,
+     "emoji": "🛡️",
+     "nome": "Missão Pessoal dos Seguidores",
+     "ganha": "Lydia, Aela, Mjoll e Serana ganham uma missão pessoal cada, com prêmio único",
+     "paga": "Só depois de 10 dias juntos · sem voz nova (só texto)",
+     "status": "ideia",
+     "ref": "nosso · .esp: missões novas",
+     "voto": ""
+    },
+    {
+     "n": 23,
+     "emoji": "🌟",
+     "nome": "Interesting NPCs (3DNPC)",
+     "ganha": "Mais de 250 personagens com voz, 50 missões, 25 seguidores e 15 pessoas para casar",
+     "paga": "TALVEZ · 1 a 2 GB de voz: conferir a memória do Switch e testar sozinho primeiro",
+     "status": "ideia",
+     "ref": "PC · Nexus SSE 7451 · Kris Takahashi (Thuggysmurf)",
+     "voto": ""
+    },
+    {
+     "n": 24,
+     "emoji": "🏝️",
+     "nome": "Falskaar",
+     "ganha": "Terra nova inteira, com 26 missões, personagens dublados e música própria",
+     "paga": "TALVEZ · terra nova pesa: conferir memória e tempo de carregar",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"Falskaar\") · AlexanderJVelicky",
+     "voto": ""
+    },
+    {
+     "n": 25,
+     "emoji": "🐉",
+     "nome": "Wyrmstooth",
+     "ganha": "Ilha nova com missão longa e um dragão chefe no fim",
+     "paga": "SERVE NO SWITCH · já tem dublagem PT-BR (Nexus SSE 110574)",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"Wyrmstooth\") · Jonx0r",
+     "voto": ""
+    },
+    {
+     "n": 26,
+     "emoji": "🏰",
+     "nome": "Beyond Skyrim: Bruma",
+     "ganha": "Um pedaço de Cyrodiil com dezenas de missões, personagens dublados, armas e armaduras novas",
+     "paga": "TALVEZ · o mais pesado (~2,5 GB): testar sozinho, pode travar com outros mods grandes",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"Beyond Skyrim Bruma\") · equipe Beyond Skyrim",
+     "voto": ""
+    },
+    {
+     "n": 27,
+     "emoji": "⏳",
+     "nome": "The Forgotten City",
+     "ganha": "Mistério numa cidade presa no tempo, com várias soluções e finais",
+     "paga": "TALVEZ · precisa testar no Switch · fala em inglês",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"The Forgotten City\") · Modern Storyteller",
+     "voto": ""
+    },
+    {
+     "n": 28,
+     "emoji": "✂️",
+     "nome": "Cutting Room Floor",
+     "ganha": "Volta conteúdo cortado: vilas, personagens, falas e missões",
+     "paga": "SERVE NO SWITCH (conferir) · texto para traduzir",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"Cutting Room Floor\") · Arthmoor",
+     "voto": ""
+    },
+    {
+     "n": 29,
+     "emoji": "🔨",
+     "nome": "Helgen Reborn",
+     "ganha": "Reconstruir Helgen, com missões e uma fortaleza no fim",
+     "paga": "TALVEZ · precisa testar no Switch",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"Helgen Reborn\")",
+     "voto": ""
+    },
+    {
+     "n": 30,
+     "emoji": "🌙",
+     "nome": "Moonpath to Elsweyr",
+     "ganha": "Viagem a uma terra khajiit nova, com missão e personagens dublados",
+     "paga": "TALVEZ · terra nova: conferir memória",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"Moonpath to Elsweyr\")",
+     "voto": ""
+    },
+    {
+     "n": 31,
+     "emoji": "⚙️",
+     "nome": "Clockwork",
+     "ganha": "Mansão misteriosa com missão e, no fim, vira sua casa",
+     "paga": "TALVEZ · precisa testar no Switch",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"Clockwork\")",
+     "voto": ""
+    },
+    {
+     "n": 32,
+     "emoji": "👁️",
+     "nome": "Vigilant",
+     "ganha": "Campanha enorme e sombria dos Vigilantes de Stendarr, toda dublada",
+     "paga": "TALVEZ · muito grande: pesa na memória do Switch",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"Vigilant\")",
+     "voto": ""
+    },
+    {
+     "n": 33,
+     "emoji": "📜",
+     "nome": "Missives",
+     "ganha": "Quadros de avisos nas cidades com missões curtas e prêmio",
+     "paga": "TALVEZ · precisa testar no Switch",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"Missives\")",
+     "voto": ""
+    },
+    {
+     "n": 34,
+     "emoji": "🏛️",
+     "nome": "Legacy of the Dragonborn",
+     "ganha": "Museu gigante em Solitude para expor relíquias e itens únicos, com escavações e missões",
+     "paga": "TALVEZ / PESADO · 1,5 a 3 GB · usar versão sem SKSE · pode pesar junto com o 3DNPC · dublagem PT-BR da Moonody",
+     "status": "ideia",
+     "ref": "PC · Nexus SSE 11802 · icecreamassassin",
+     "voto": ""
+    },
+    {
+     "n": 35,
+     "emoji": "🗿",
+     "nome": "Zim's Immersive Artifacts",
+     "ganha": "Cada artefato do jogo ganha visual único e poder mais forte",
+     "paga": "SERVE NO SWITCH · com textura reduzida para 1K",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"Zim's Immersive Artifacts\") · Zim",
+     "voto": ""
+    },
+    {
+     "n": 36,
+     "emoji": "🥋",
+     "nome": "Immersive Armors",
+     "ganha": "Dezenas de conjuntos de armadura novos, espalhados pelo mundo e nas lojas",
+     "paga": "TALVEZ · muita textura: reduzir para 1K",
+     "status": "ideia",
+     "ref": "PC · Nexus SSE 3479 · Hothtrooper44",
+     "voto": ""
+    },
+    {
+     "n": 37,
+     "emoji": "⚔️",
+     "nome": "Immersive Weapons",
+     "ganha": "Centenas de armas novas espalhadas pelo mundo",
+     "paga": "TALVEZ · reduzir texturas para 1K",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"Immersive Weapons\") · Hothtrooper44 e equipe",
+     "voto": ""
+    },
+    {
+     "n": 38,
+     "emoji": "🔮",
+     "nome": "Apocalypse - Magic of Skyrim",
+     "ganha": "155 magias novas para achar e comprar",
+     "paga": "SERVE NO SWITCH · texto para traduzir",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"Apocalypse\") · Enai Siaion",
+     "voto": ""
+    },
+    {
+     "n": 39,
+     "emoji": "✨",
+     "nome": "Summermyst - Enchantments of Skyrim",
+     "ganha": "100 encantamentos novos para o equipamento",
+     "paga": "SERVE NO SWITCH · texto para traduzir",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"Summermyst\") · Enai Siaion",
+     "voto": ""
+    },
+    {
+     "n": 40,
+     "emoji": "🌳",
+     "nome": "Ordinator - Perks of Skyrim",
+     "ganha": "Árvores de talento novas: jeitos novos de montar o personagem",
+     "paga": "SERVE NO SWITCH (1 ou 2 talentos não funcionam sem SKSE) · mexe em combate: opcional",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"Ordinator\") · Enai Siaion",
+     "voto": ""
+    },
+    {
+     "n": 41,
+     "emoji": "📢",
+     "nome": "Thunderchild - Epic Shout Package",
+     "ganha": "Dezenas de gritos novos, com palavras em muralhas novas para achar",
+     "paga": "SERVE NO SWITCH (conferir) · texto para traduzir",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"Thunderchild\") · Enai Siaion",
+     "voto": ""
+    },
+    {
+     "n": 42,
+     "emoji": "🙏",
+     "nome": "Wintersun - Faiths of Skyrim",
+     "ganha": "Escolher um deus e ganhar bênçãos por seguir a fé dele",
+     "paga": "TALVEZ · precisa testar no Switch",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"Wintersun\") · Enai Siaion",
+     "voto": ""
+    },
+    {
+     "n": 43,
+     "emoji": "🪨",
+     "nome": "Andromeda - Unique Standing Stones",
+     "ganha": "Pedras Guardiãs novas, cada uma com um poder único",
+     "paga": "SERVE NO SWITCH (conferir)",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"Andromeda\") · Enai Siaion",
+     "voto": ""
+    },
+    {
+     "n": 44,
+     "emoji": "💀",
+     "nome": "Undeath",
+     "ganha": "Missão longa para virar um lich, com poderes próprios",
+     "paga": "TALVEZ · precisa testar no Switch",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"Undeath\") · Enai Siaion",
+     "voto": ""
+    },
+    {
+     "n": 45,
+     "emoji": "🧬",
+     "nome": "Imperious - Races of Skyrim",
+     "ganha": "Cada raça ganha poderes novos e diferentes",
+     "paga": "SERVE NO SWITCH (conferir)",
+     "status": "ideia",
+     "ref": "PC · Nexus (buscar \"Imperious\") · Enai Siaion",
+     "voto": ""
+    },
+    {
+     "n": 46,
+     "emoji": "🏺",
+     "nome": "Rare Curios (Anniversary)",
+     "ganha": "Itens raros de outras províncias à venda com o Khajiit e nas lojas",
+     "paga": "Só se o NSP for a Anniversary · texto para traduzir",
+     "status": "ideia",
+     "ref": "Creation oficial · skyrim_aoc.ccc",
+     "voto": ""
+    },
+    {
+     "n": 47,
+     "emoji": "😈",
+     "nome": "Saints & Seducers (Anniversary)",
+     "ganha": "Missão nova com armaduras e armas novas",
+     "paga": "Só se o NSP for a Anniversary · texto para traduzir",
+     "status": "ideia",
+     "ref": "Creation oficial · skyrim_aoc.ccc",
+     "voto": ""
+    },
+    {
+     "n": 48,
+     "emoji": "🌋",
+     "nome": "The Cause (Anniversary)",
+     "ganha": "Missão nova com uma ilha nova e equipamentos",
+     "paga": "Só se o NSP for a Anniversary · texto para traduzir",
+     "status": "ideia",
+     "ref": "Creation oficial · skyrim_aoc.ccc",
+     "voto": ""
+    },
+    {
+     "n": 49,
+     "emoji": "👻",
+     "nome": "Ghosts of the Tribunal (Anniversary)",
+     "ganha": "Missão nova com armadura e itens únicos",
+     "paga": "Só se o NSP for a Anniversary · texto para traduzir",
+     "status": "ideia",
+     "ref": "Creation oficial · skyrim_aoc.ccc",
+     "voto": ""
+    },
+    {
+     "n": 50,
+     "emoji": "🏗️",
+     "nome": "Forgotten Seasons (Anniversary)",
+     "ganha": "Masmorra anã grande, com prêmio no fim",
+     "paga": "Só se o NSP for a Anniversary · texto para traduzir",
+     "status": "ideia",
+     "ref": "Creation oficial · skyrim_aoc.ccc",
+     "voto": ""
+    },
+    {
+     "n": 51,
+     "emoji": "🔩",
+     "nome": "Tools of Kagrenac (Anniversary)",
+     "ganha": "Missão atrás das ferramentas anãs lendárias",
+     "paga": "Só se o NSP for a Anniversary · texto para traduzir",
+     "status": "ideia",
+     "ref": "Creation oficial · skyrim_aoc.ccc",
+     "voto": ""
+    },
+    {
+     "n": 52,
+     "emoji": "🧟",
+     "nome": "Masmorras Curtas (Plague of the Dead, Dead Man's Dread, Bthardamz)",
+     "ganha": "Três masmorras e missões curtas com prêmio",
+     "paga": "Só se o NSP for a Anniversary · texto para traduzir",
+     "status": "ideia",
+     "ref": "Creation oficial · skyrim_aoc.ccc",
+     "voto": ""
+    },
+    {
+     "n": 53,
+     "emoji": "🏡",
+     "nome": "Casas Novas (Anniversary)",
+     "ganha": "Casas novas para morar e guardar coleção (Tundra Homestead, Hendraheim, Myrwatch e outras)",
+     "paga": "Só se o NSP for a Anniversary",
+     "status": "ideia",
+     "ref": "Creation oficial · skyrim_aoc.ccc",
+     "voto": ""
+    },
+    {
+     "n": 54,
+     "emoji": "🎣",
+     "nome": "Pescaria (Anniversary)",
+     "ganha": "Pescar peixes raros para colecionar e expor",
+     "paga": "Só se o NSP for a Anniversary",
+     "status": "ideia",
+     "ref": "Creation oficial · skyrim_aoc.ccc",
+     "voto": ""
+    },
+    {
+     "n": 55,
+     "emoji": "🎭",
+     "nome": "Coleção de Máscaras",
+     "ganha": "Cada máscara de Sacerdote Dragão juntada deixa todas as outras mais fortes",
+     "paga": "Os Sacerdotes Dragão ficam mais fortes",
+     "status": "ideia",
+     "ref": "nosso · .esp: encantamentos das máscaras + script",
+     "voto": ""
+    },
+    {
+     "n": 56,
+     "emoji": "🌀",
+     "nome": "Artefatos Daédricos Despertos",
+     "ganha": "Cada artefato daédrico coletado aumenta o poder dos outros",
+     "paga": "Cultistas rivais aparecem nas estradas",
+     "status": "ideia",
+     "ref": "nosso · .esp: encantamentos + script",
+     "voto": ""
+    },
+    {
+     "n": 57,
+     "emoji": "🗺️",
+     "nome": "Mapas do Tesouro Novos",
+     "ganha": "10 mapas novos que levam a baús com item único",
+     "paga": "Cada baú é guardado por um chefe draugr",
+     "status": "ideia",
+     "ref": "nosso · .esp: itens + baús + listas de inimigos",
+     "voto": ""
+    },
+    {
+     "n": 58,
+     "emoji": "🐲",
+     "nome": "Troféus de Dragão",
+     "ganha": "Cada dragão solta 1 peça rara (dente, chifre, escama) que vira armadura lendária na forja",
+     "paga": "Dragões com +20% de vida",
+     "status": "ideia",
+     "ref": "nosso · .esp: lista de saque + receitas de forja",
+     "voto": ""
+    },
+    {
+     "n": 59,
+     "emoji": "⚒️",
+     "nome": "Forja Lendária",
+     "ganha": "Melhorar uma peça até Lendária dá 1 encantamento extra pequeno nela",
+     "paga": "Cada peça Lendária pede osso de dragão ou coração de daedra",
+     "status": "ideia",
+     "ref": "nosso · .esp: receitas + script",
+     "voto": ""
+    },
+    {
+     "n": 60,
+     "emoji": "🤖",
+     "nome": "Autômato de Estimação",
+     "ganha": "Consertar um centurião anão que vira seu seguidor",
+     "paga": "Precisa de 10 peças anãs raras e ele não sobe de nível",
+     "status": "ideia",
+     "ref": "nosso · .esp: seguidor novo + missão",
+     "voto": ""
+    },
+    {
+     "n": 61,
+     "emoji": "📖",
+     "nome": "Biblioteca Viva",
+     "ganha": "Ler todos os livros de habilidade de uma escola dá um poder único dela",
+     "paga": "Os livros saem das estantes das casas e vão para masmorras",
+     "status": "ideia",
+     "ref": "nosso · .esp: livros + script",
+     "voto": ""
+    },
+    {
+     "n": 62,
+     "emoji": "🖼️",
+     "nome": "Museu em Casa",
+     "ganha": "Expositores em Breezehome e Proudspire para artefatos e máscaras (versão leve do Legacy)",
+     "paga": "Menor que o Legacy: só artefatos daédricos e máscaras",
+     "status": "ideia",
+     "ref": "nosso · .esp: expositores",
+     "voto": ""
+    },
+    {
+     "n": 63,
+     "emoji": "🪨",
+     "nome": "Pedra Dupla",
+     "ganha": "Usar 2 Pedras Guardiãs ao mesmo tempo",
+     "paga": "A segunda só a partir do nível 25",
+     "status": "ideia",
+     "ref": "nosso · .esp: script das pedras",
+     "voto": ""
+    }
+   ],
+   "pacote": null
+  },
+  {
+   "id": "ddda",
+   "nome": "Dragon's Dogma: Dark Arisen",
+   "emoji": "🛡️",
+   "cor": "#8a3324",
+   "tid": "(ver ao abrir)",
+   "resumo": "O Arisen e seus peões (companheiros criados por você) contra o dragão Grigori, em Gransys e na ilha Bitterblack. Não tem PT-BR oficial nem dublagem de fã.",
+   "dados": "No PC os mods trocam arquivos .arc (nativePC/rom); no Switch os mesmos .arc ficam no romfs. Nenhum mod de .arc foi testado no Switch: o primeiro passo é abrir um .arc com ARCtool ou Gibbed.MT. Mod com dinput8.dll não serve.",
+   "mods": [
+    {
+     "n": 1,
+     "emoji": "🇧🇷",
+     "nome": "Tradução PT-BR do Texto",
+     "ganha": "Dragon's Dogma inteiro em português do Brasil: menus, missões e falas dos peões",
+     "paga": "O jogo não tem PT-BR oficial: trabalho grande, feito por nós · conferir onde fica o texto no Switch",
+     "status": "ideia",
+     "ref": "nosso · arquivos de texto (.gmd) dentro dos .arc",
+     "voto": ""
+    },
+    {
+     "n": 2,
+     "emoji": "📝",
+     "nome": "Tradução de Fã (CoringaK)",
+     "ganha": "Tradução de texto PT-BR já feita para PC (2025): base para comparar e acelerar a nossa",
+     "paga": "TALVEZ · página não confirmada (talvez mods/672) · o formato do PC pode ser diferente do Switch",
+     "status": "ideia",
+     "ref": "PC · Nexus Dragon's Dogma (buscar \"PT-BR\") · CoringaK",
+     "voto": ""
+    },
+    {
+     "n": 3,
+     "emoji": "🗾",
+     "nome": "Vozes Japonesas",
+     "ganha": "Troca as vozes em inglês pelas japonesas",
+     "paga": "TALVEZ · não é PT-BR · arquivos de som grandes",
+     "status": "ideia",
+     "ref": "PC · Nexus Dragon's Dogma 108",
+     "voto": ""
+    },
+    {
+     "n": 4,
+     "emoji": "🎞️",
+     "nome": "60 FPS",
+     "ganha": "O jogo roda a 60 quadros por segundo",
+     "paga": "SERVE NO SWITCH (pronto) · pode cair de quadros em lugares cheios",
+     "status": "ideia",
+     "ref": "Switch · gamebrew.org (Dragons Dogma 60 FPS hack Switch)",
+     "voto": ""
+    },
+    {
+     "n": 5,
+     "emoji": "🗡️",
+     "nome": "Greatsword MAX",
+     "ganha": "O Guerreiro vira uma classe nova: golpes novos, escudo, rolamento e contra-ataque",
+     "paga": "TALVEZ · formato .arc do Switch · conferir na página se não usa DLL",
+     "status": "ideia",
+     "ref": "PC · Nexus Dragon's Dogma 474",
+     "voto": ""
+    },
+    {
+     "n": 6,
+     "emoji": "👊",
+     "nome": "Unarmed Combat",
+     "ganha": "Estilo de luta novo: chutes elementais, deslizes e bloqueio com contra-golpe",
+     "paga": "TALVEZ · formato .arc",
+     "status": "ideia",
+     "ref": "PC · Nexus Dragon's Dogma 602",
+     "voto": ""
+    },
+    {
+     "n": 7,
+     "emoji": "🖤",
+     "nome": "Berserk Equipment Restored",
+     "ganha": "Armadura Berserker e a espada Matadora de Dragões, do anime Berserk",
+     "paga": "TALVEZ · modelos e texturas em .arc · bom primeiro teste no Switch",
+     "status": "ideia",
+     "ref": "PC · Nexus Dragon's Dogma 776",
+     "voto": ""
+    },
+    {
+     "n": 8,
+     "emoji": "🔥",
+     "nome": "Spell Mod Pack",
+     "ganha": "Magias novas e fortes, cada uma instalada separada",
+     "paga": "TALVEZ · formato .arc",
+     "status": "ideia",
+     "ref": "PC · Nexus Dragon's Dogma 379",
+     "voto": ""
+    },
+    {
+     "n": 9,
+     "emoji": "🛡️",
+     "nome": "Magick Shield's Skills EX",
+     "ganha": "O escudo mágico ganha contra-golpe com magia e investida que solta feitiço",
+     "paga": "TALVEZ · formato .arc",
+     "status": "ideia",
+     "ref": "PC · Nexus Dragon's Dogma 571",
+     "voto": ""
+    },
+    {
+     "n": 10,
+     "emoji": "🏹",
+     "nome": "Magick Bow Modification Pack",
+     "ganha": "O arco mágico solta mais flechas e as teleguiadas ricocheteiam no chão",
+     "paga": "TALVEZ · formato .arc",
+     "status": "ideia",
+     "ref": "PC · Nexus Dragon's Dogma 592",
+     "voto": ""
+    },
+    {
+     "n": 11,
+     "emoji": "💥",
+     "nome": "Longbow Skills Mod Pack",
+     "ganha": "Flechas explosivas maiores, flechas com elemento e habilidades melhores",
+     "paga": "TALVEZ · formato .arc",
+     "status": "ideia",
+     "ref": "PC · Nexus Dragon's Dogma 608",
+     "voto": ""
+    },
+    {
+     "n": 12,
+     "emoji": "🧊",
+     "nome": "Frigor EX",
+     "ganha": "A magia de gelo cria plataformas empilháveis e uma barreira: vira ferramenta de exploração",
+     "paga": "TALVEZ · formato .arc",
+     "status": "ideia",
+     "ref": "PC · Nexus Dragon's Dogma 533",
+     "voto": ""
+    },
+    {
+     "n": 13,
+     "emoji": "🌍",
+     "nome": "World Difficulty",
+     "ganha": "Inimigos novos em lugares novos, chefes diferentes e um Novo Jogo+ remixado",
+     "paga": "TALVEZ · formato .arc · deixa mais difícil: se ficar punitivo, tirar",
+     "status": "ideia",
+     "ref": "PC · Nexus Dragon's Dogma 378",
+     "voto": ""
+    },
+    {
+     "n": 14,
+     "emoji": "🎁",
+     "nome": "Greater Rewards",
+     "ganha": "Prêmios maiores nas missões principais e secundárias",
+     "paga": "TALVEZ · formato .arc · mexe em ouro e itens: opcional",
+     "status": "ideia",
+     "ref": "PC · Nexus Dragon's Dogma 371",
+     "voto": ""
+    },
+    {
+     "n": 15,
+     "emoji": "🦘",
+     "nome": "Jump",
+     "ganha": "Pulo mais alto e escalada melhor: abre caminhos novos no mapa",
+     "paga": "TALVEZ · formato .arc",
+     "status": "ideia",
+     "ref": "PC · Nexus Dragon's Dogma 53",
+     "voto": ""
+    },
+    {
+     "n": 16,
+     "emoji": "💬",
+     "nome": "Peões Tagarelas",
+     "ganha": "Os peões ganham falas novas: comentam lugares, contam histórias e avisam de baú escondido",
+     "paga": "A dica de baú só vale para lugar onde o peão já esteve",
+     "status": "ideia",
+     "ref": "nosso · .gmd das falas dos peões",
+     "voto": ""
+    },
+    {
+     "n": 17,
+     "emoji": "💘",
+     "nome": "Amado Escolhido",
+     "ganha": "Escolher quem vira seu Amado (o romance do jogo) com um presente único",
+     "paga": "O presente só sai de uma missão nova",
+     "status": "ideia",
+     "ref": "nosso · afinidade + item novo",
+     "voto": ""
+    },
+    {
+     "n": 18,
+     "emoji": "🏕️",
+     "nome": "Começo Direto",
+     "ganha": "Pula o prólogo e começa no Acampamento Encontro, com o peão principal já criado",
+     "paga": "Perde os itens do prólogo",
+     "status": "ideia",
+     "ref": "nosso · .arc da missão inicial",
+     "voto": ""
+    },
+    {
+     "n": 19,
+     "emoji": "🎓",
+     "nome": "Vocações Híbridas Cedo",
+     "ganha": "Assassino, Arqueiro Mago e Cavaleiro Místico liberados desde o começo",
+     "paga": "Começam sem nenhuma habilidade aprendida",
+     "status": "ideia",
+     "ref": "nosso · tabela de vocações",
+     "voto": ""
+    },
+    {
+     "n": 20,
+     "emoji": "💎",
+     "nome": "Pedra Desperta em Dobro",
+     "ganha": "Fragmentos de Pedra Desperta em dobro nos baús escondidos",
+     "paga": "Os baús ficam em lugares mais altos e escondidos",
+     "status": "ideia",
+     "ref": "nosso · tabelas de baú (.arc)",
+     "voto": ""
+    },
+    {
+     "n": 21,
+     "emoji": "🔮",
+     "nome": "Portcristais Escondidos",
+     "ganha": "3 portcristais novos escondidos no mapa (pontos de viagem rápida)",
+     "paga": "Cada um guardado por um monstro grande (ciclope, quimera, grifo)",
+     "status": "ideia",
+     "ref": "nosso · .arc de mapa + itens",
+     "voto": ""
+    },
+    {
+     "n": 22,
+     "emoji": "🐉",
+     "nome": "Forja do Dragão Dupla",
+     "ganha": "Equipamento \"Forjado pelo Dragão\" ganha um nível a mais",
+     "paga": "Só depois de vencer o Grigori",
+     "status": "ideia",
+     "ref": "nosso · tabela de melhoria de equipamento",
+     "voto": ""
+    },
+    {
+     "n": 23,
+     "emoji": "🌑",
+     "nome": "Bitterblack Abençoado",
+     "ganha": "Equipamento amaldiçoado de Bitterblack vem com 1 bônus extra ao ser revelado",
+     "paga": "A Morte aparece um pouco mais cedo em Bitterblack",
+     "status": "ideia",
+     "ref": "nosso · tabelas de saque de Bitterblack",
+     "voto": ""
+    },
+    {
+     "n": 24,
+     "emoji": "🏆",
+     "nome": "Troféus de Caça",
+     "ganha": "Cada monstro grande solta um troféu; juntar 10 diferentes dá um anel único",
+     "paga": "Os troféus pesam na mochila",
+     "status": "ideia",
+     "ref": "nosso · itens novos + saque",
+     "voto": ""
+    },
+    {
+     "n": 25,
+     "emoji": "🗝️",
+     "nome": "Arsenal Escondido",
+     "ganha": "Armas e armaduras de Bitterblack aparecem, raras, em baús de Gransys",
+     "paga": "Só nos baús mais perigosos",
+     "status": "ideia",
+     "ref": "nosso · tabelas de baú",
+     "voto": ""
+    },
+    {
+     "n": 26,
+     "emoji": "🐲",
+     "nome": "Escamas Raras",
+     "ganha": "Drakes e wyrms soltam escama rara para forjar equipamento",
+     "paga": "Eles têm +20% de vida",
+     "status": "ideia",
+     "ref": "nosso · saque + vida dos dragões",
+     "voto": ""
+    },
+    {
+     "n": 27,
+     "emoji": "🧠",
+     "nome": "Peão de Duas Inclinações",
+     "ganha": "O peão principal segue 2 inclinações ao mesmo tempo (ex.: Desafiador + Guardião)",
+     "paga": "Cada inclinação vale metade",
+     "status": "ideia",
+     "ref": "nosso · dados dos peões",
+     "voto": ""
+    },
+    {
+     "n": 28,
+     "emoji": "📋",
+     "nome": "Missões Novas do Quadro",
+     "ganha": "Missões novas nos quadros do Acampamento e de Gran Soren, com prêmio único",
+     "paga": "Só texto, sem voz nova",
+     "status": "ideia",
+     "ref": "nosso · .gmd + dados de missão",
+     "voto": ""
+    },
+    {
+     "n": 29,
+     "emoji": "🗺️",
+     "nome": "Cartógrafo",
+     "ganha": "Explorar todos os pontos de uma região dá um item raro",
+     "paga": "Precisa achar todos os pontos daquela região",
+     "status": "ideia",
+     "ref": "nosso · script/flags de mapa",
+     "voto": ""
+    },
+    {
+     "n": 30,
+     "emoji": "🎒",
+     "nome": "Equipamento de Partida",
+     "ganha": "Começa com 1 peça rara sorteada",
+     "paga": "Só dá para usar a partir do nível 10",
+     "status": "ideia",
+     "ref": "nosso · itens iniciais",
+     "voto": ""
+    }
+   ],
+   "pacote": null
+  },
+  {
+   "id": "dsr",
+   "nome": "Dark Souls Remastered",
+   "emoji": "🔥",
+   "cor": "#8a6a1e",
+   "tid": "01004AB00A260000",
+   "resumo": "Lordran, fogueiras e chefes lendários. Já tem legendas e menus em PT-BR oficiais (seguem o idioma do Switch): não precisa traduzir o jogo base.",
+   "dados": "No Switch os mods trocam o arquivo dvdbnd0.bdt inteiro (atmosphere/contents/01004AB00A260000/romfs). Dois mods juntos = juntar tudo num arquivo só. Já existem ports de PC para Switch (Ascended, Cursed Souls). Mod com DLL não serve. Online quebra: jogar offline.",
+   "mods": [
+    {
+     "n": 1,
+     "emoji": "👸",
+     "nome": "Daughters of Ash Remastered",
+     "ganha": "Refaz boa parte do jogo: chefes, inimigos, personagens, histórias, armas, segredos e conteúdo cortado de volta",
+     "paga": "TALVEZ · precisa portar para o dvdbnd0.bdt · conferir se o português da página é PT-BR",
+     "status": "ideia",
+     "ref": "PC · Nexus DSR 140",
+     "voto": ""
+    },
+    {
+     "n": 2,
+     "emoji": "⬆️",
+     "nome": "Ascended Mod (Ascension)",
+     "ganha": "Conjuntos de armadura com efeito, armas com efeitos novos, classes novas, áreas novas e música nova de chefe",
+     "paga": "SERVE NO SWITCH (port pronto, testado no SXOS: conferir no Atmosphere) · deixa mais difícil",
+     "status": "ideia",
+     "ref": "PC · Nexus DSR 152 · Switch: gamebrew.org (Dark Souls Ascension Mod Switch)",
+     "voto": ""
+    },
+    {
+     "n": 3,
+     "emoji": "🎲",
+     "nome": "Item Randomizer",
+     "ganha": "Embaralha onde os itens estão, com \"semente\": cada baú vira surpresa",
+     "paga": "TALVEZ · gerar no PC e empacotar no dvdbnd0.bdt",
+     "status": "ideia",
+     "ref": "PC · Nexus DSR 86 · thefifthmatt",
+     "voto": ""
+    },
+    {
+     "n": 4,
+     "emoji": "👑",
+     "nome": "The Old Lords 3.0",
+     "ganha": "Consumíveis e equipamentos novos, inimigos em lugares novos, conteúdo cortado e magias refeitas",
+     "paga": "TALVEZ · precisa portar",
+     "status": "ideia",
+     "ref": "PC · Nexus DSR 476",
+     "voto": ""
+    },
+    {
+     "n": 5,
+     "emoji": "🔁",
+     "nome": "Roguelike Souls - The Binding of Lordran",
+     "ganha": "O jogo vira um roguelike: itens e inimigos aleatórios a cada partida",
+     "paga": "TALVEZ · precisa portar",
+     "status": "ideia",
+     "ref": "PC · Nexus DSR 255",
+     "voto": ""
+    },
+    {
+     "n": 6,
+     "emoji": "🌫️",
+     "nome": "Fog Gate Randomizer",
+     "ganha": "Embaralha para onde cada névoa leva: o mapa vira um labirinto novo",
+     "paga": "TALVEZ · gerar no PC e portar",
+     "status": "ideia",
+     "ref": "PC · Nexus DSR 165 · thefifthmatt",
+     "voto": ""
+    },
+    {
+     "n": 7,
+     "emoji": "☠️",
+     "nome": "Cursed Souls",
+     "ganha": "Todos os inimigos viram fantasmas: precisa de um anel amaldiçoado para causar dano",
+     "paga": "SERVE NO SWITCH (port pronto) · desafio pesado",
+     "status": "ideia",
+     "ref": "PC/Switch · Nexus DSR 202 · guia gamebrew.org",
+     "voto": ""
+    },
+    {
+     "n": 8,
+     "emoji": "🔊",
+     "nome": "Sons em Alta Qualidade",
+     "ganha": "Troca os sons comprimidos do Switch por sons melhores",
+     "paga": "SERVE NO SWITCH (feito para Switch) · arquivo maior",
+     "status": "ideia",
+     "ref": "Switch · Nexus DSR 105",
+     "voto": ""
+    },
+    {
+     "n": 9,
+     "emoji": "🏕️",
+     "nome": "Better Bonfires",
+     "ganha": "Viagem para qualquer fogueira desde o começo e fogueira nova na torre do sino",
+     "paga": "TALVEZ · precisa portar · é mais conforto que diversão nova: opcional",
+     "status": "ideia",
+     "ref": "PC · Nexus DSR 313",
+     "voto": ""
+    },
+    {
+     "n": 10,
+     "emoji": "🎞️",
+     "nome": "60 FPS",
+     "ganha": "O jogo roda a 60 quadros por segundo",
+     "paga": "SERVE NO SWITCH (pronto) · pode cair de quadros em lugares cheios",
+     "status": "ideia",
+     "ref": "Switch · hack de 60 FPS",
+     "voto": ""
+    },
+    {
+     "n": 11,
+     "emoji": "🎙️",
+     "nome": "Dublagem PT-BR de Fã",
+     "ganha": "O jogo todo falado em PT-BR, com o timbre das vozes originais (inclui a DLC de Artorias)",
+     "paga": "TALVEZ / DIFÍCIL · sons e vídeos ficam dentro do dvdbnd0.bdt: precisa reempacotar · vídeos do PC podem estar em outro formato",
+     "status": "ideia",
+     "ref": "PC · Nexus DSR 759",
+     "voto": ""
+    },
+    {
+     "n": 12,
+     "emoji": "☀️",
+     "nome": "Sol de Solaire",
+     "ganha": "Solaire aparece para ajudar em mais chefes (sinal dourado em mais névoas)",
+     "paga": "O sinal só aparece se você estiver humano",
+     "status": "ideia",
+     "ref": "nosso · eventos de mapa (sinais de NPC)",
+     "voto": ""
+    },
+    {
+     "n": 13,
+     "emoji": "🧅",
+     "nome": "Siegmeyer Sobrevive",
+     "ganha": "Siegmeyer, o cavaleiro cebola, ganha um final feliz com presente melhor",
+     "paga": "A missão dele tem mais passos",
+     "status": "ideia",
+     "ref": "nosso · eventos + falas",
+     "voto": ""
+    },
+    {
+     "n": 14,
+     "emoji": "🚪",
+     "nome": "Pular o Asilo",
+     "ganha": "Começa direto no Santuário do Elo de Fogo",
+     "paga": "Os itens do Asilo continuam lá: buscar depois com o corvo",
+     "status": "ideia",
+     "ref": "nosso · evento de começo",
+     "voto": ""
+    },
+    {
+     "n": 15,
+     "emoji": "🛡️",
+     "nome": "Conjunto Completo",
+     "ganha": "Vestir o conjunto inteiro de uma armadura dá um efeito (ex.: Havel = mais equilíbrio)",
+     "paga": "Peças avulsas ficam um pouco mais fracas",
+     "status": "ideia",
+     "ref": "nosso · param de armadura + efeitos",
+     "voto": ""
+    },
+    {
+     "n": 16,
+     "emoji": "👹",
+     "nome": "Alma de Chefe Dupla",
+     "ganha": "Cada chefe solta 2 almas de chefe: dá para fazer 2 armas ou anéis únicos",
+     "paga": "Chefes com +15% de vida",
+     "status": "ideia",
+     "ref": "nosso · saque dos chefes + vida",
+     "voto": ""
+    },
+    {
+     "n": 17,
+     "emoji": "📦",
+     "nome": "Mímico Generoso",
+     "ganha": "Mímicos (baús que mordem) sempre soltam item raro",
+     "paga": "Há mais mímicos",
+     "status": "ideia",
+     "ref": "nosso · saque + mapa",
+     "voto": ""
+    },
+    {
+     "n": 18,
+     "emoji": "🦎",
+     "nome": "Lagartos de Cristal",
+     "ganha": "Mais lagartos de cristal (soltam titanita rara) e eles voltam a cada Novo Jogo+",
+     "paga": "Fogem mais rápido",
+     "status": "ideia",
+     "ref": "nosso · inimigos do mapa",
+     "voto": ""
+    },
+    {
+     "n": 19,
+     "emoji": "🪨",
+     "nome": "Titanita Escondida",
+     "ganha": "Blocos de titanita extras em lugares secretos",
+     "paga": "Guardados por cavaleiros negros",
+     "status": "ideia",
+     "ref": "nosso · itens do mapa",
+     "voto": ""
+    },
+    {
+     "n": 20,
+     "emoji": "💍",
+     "nome": "Anel do Colecionador",
+     "ganha": "Anel novo: cada anel diferente que você tem aumenta um pouco seus atributos",
+     "paga": "Ocupa um dos 2 espaços de anel",
+     "status": "ideia",
+     "ref": "nosso · item novo + efeito",
+     "voto": ""
+    },
+    {
+     "n": 21,
+     "emoji": "🤝",
+     "nome": "Pactos Recompensados",
+     "ganha": "Cada pacto dá o prêmio final mais cedo",
+     "paga": "Trair um pacto tira mais (custa o dobro para voltar)",
+     "status": "ideia",
+     "ref": "nosso · tabela de pactos",
+     "voto": ""
+    },
+    {
+     "n": 22,
+     "emoji": "🔨",
+     "nome": "Andre Mestre Ferreiro",
+     "ganha": "Andre faz reforço Divino e Oculto sem precisar da brasa",
+     "paga": "Brasas de Caos e Encantada continuam necessárias",
+     "status": "ideia",
+     "ref": "nosso · tabela de reforço",
+     "voto": ""
+    },
+    {
+     "n": 23,
+     "emoji": "💬",
+     "nome": "Lordran Falante",
+     "ganha": "Personagens com falas novas sobre o que você já fez",
+     "paga": "Só texto, sem voz nova",
+     "status": "ideia",
+     "ref": "nosso · textos (.fmg)",
+     "voto": ""
+    },
+    {
+     "n": 24,
+     "emoji": "➕",
+     "nome": "Novo Jogo+ Novo",
+     "ganha": "O Novo Jogo+ coloca itens novos e anéis +1 nos baús",
+     "paga": "Só vale do Novo Jogo+ em diante",
+     "status": "ideia",
+     "ref": "nosso · saque por ciclo",
+     "voto": ""
+    },
+    {
+     "n": 25,
+     "emoji": "🔥",
+     "nome": "Fogueira Premiada",
+     "ganha": "Acender cada fogueira pela primeira vez dá 1 item (humanidade ou titanita)",
+     "paga": "Só na primeira vez de cada fogueira",
+     "status": "ideia",
+     "ref": "nosso · eventos de fogueira",
+     "voto": ""
+    },
+    {
+     "n": 26,
+     "emoji": "⚔️",
+     "nome": "Arsenal do Cavaleiro Negro",
+     "ganha": "Cavaleiros negros soltam a arma deles mais vezes",
+     "paga": "Batem mais forte",
+     "status": "ideia",
+     "ref": "nosso · saque + param de inimigo",
+     "voto": ""
+    },
+    {
+     "n": 27,
+     "emoji": "🎁",
+     "nome": "Dois Presentes",
+     "ganha": "Escolhe 2 presentes iniciais (era 1)",
+     "paga": "Começa com 1 nível a menos",
+     "status": "ideia",
+     "ref": "nosso · tabela de presentes",
+     "voto": ""
+    }
+   ],
+   "pacote": null
   }
  ]
 }
