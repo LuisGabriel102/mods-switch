@@ -4595,7 +4595,7 @@
      "paga": "O Switch não tem PT-BR oficial: trabalho grande, feito por nós nos terminais",
      "status": "ideia",
      "ref": "nosso · Data/Strings (.STRINGS, .DLSTRINGS, .ILSTRINGS)",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 2,
@@ -4605,7 +4605,7 @@
      "paga": "TALVEZ · feita com IA: falas curtas às vezes com chiado ou sotaque de Portugal · 2,3 GB: dividir em 2 .bsa · conferir se o áudio do Switch é .xwm igual ao do PC",
      "status": "ideia",
      "ref": "PC · Nexus SSE 105861 · DovahBR (subiu: jvsrvictor)",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 3,
@@ -4615,7 +4615,7 @@
      "paga": "TALVEZ · precisa da dublagem do DovahBR",
      "status": "ideia",
      "ref": "PC · Nexus SSE 117781 · Moonody",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 4,
@@ -4625,7 +4625,7 @@
      "paga": "TALVEZ · precisa da dublagem do DovahBR",
      "status": "ideia",
      "ref": "PC · Nexus SSE 174001",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 5,
@@ -4635,7 +4635,7 @@
      "paga": "TALVEZ · versão 1 · usar esta OU a do DovahBR, nunca as duas",
      "status": "ideia",
      "ref": "PC · Nexus SSE 178215 · Daniel9999s",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 6,
@@ -4645,7 +4645,7 @@
      "paga": "O mais pesado da lista: ~3 GB no cartão · só para uso pessoal (não redistribuir o áudio)",
      "status": "ideia",
      "ref": "nosso · junta os itens acima",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 7,
@@ -4655,7 +4655,7 @@
      "paga": "Cada mod entra na fila de tradução (mais trabalho por mod)",
      "status": "ideia",
      "ref": "nosso · .esp de cada mod",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 8,
@@ -4685,7 +4685,7 @@
      "paga": "TALVEZ · usar a versão que bate com o Skyrim 1.5 do Switch · citar o .bsa no skyrim.ini",
      "status": "ideia",
      "ref": "PC · Nexus SSE 266 · Arthmoor / Unofficial Patch Project",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 11,
@@ -4705,7 +4705,7 @@
      "paga": "SERVE NO SWITCH · fala em inglês (só o texto vira PT-BR)",
      "status": "ideia",
      "ref": "PC · Nexus SSE 1461 · Smartbluecat",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 13,
@@ -4715,7 +4715,7 @@
      "paga": "SERVE NO SWITCH (port pronto) · fala em inglês",
      "status": "ideia",
      "ref": "PC/Switch · Nexus (buscar \"Lucien\") · Joseph Russell",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 14,
@@ -4725,7 +4725,7 @@
      "paga": "SERVE NO SWITCH · já tem dublagem PT-BR (Nexus SSE 108825)",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"Sofia follower\")",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 15,
@@ -4735,7 +4735,7 @@
      "paga": "TALVEZ · conferir se a versão nova não pede SKSE · dublagem PT-BR da Moonody",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"Kaidan\")",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 16,
@@ -4745,7 +4745,7 @@
      "paga": "TALVEZ · precisa testar no Switch · fala em inglês",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"Vilja\") · Emma",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 17,
@@ -4755,7 +4755,7 @@
      "paga": "SERVE NO SWITCH · ~500 MB de voz",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"Relationship Dialogue Overhaul\")",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 18,
@@ -4765,7 +4765,7 @@
      "paga": "TALVEZ · conferir uma versão sem SKSE · 0,5 a 1 GB",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"Serana Dialogue Add-On\")",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 19,
@@ -4775,7 +4775,7 @@
      "paga": "TALVEZ · precisa testar no Switch",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"Hearthfire Multiple Adoptions\") · Kalivore",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 20,
@@ -4785,7 +4785,7 @@
      "paga": "O cônjuge pede um presente por mês do jogo (sem presente, fica emburrado 1 dia)",
      "status": "ideia",
      "ref": "nosso · .esp: falas de casamento + pacotes de IA",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 21,
@@ -4795,7 +4795,7 @@
      "paga": "Pedem um brinquedo novo de vez em quando",
      "status": "ideia",
      "ref": "nosso · .esp: falas das crianças",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 22,
@@ -4805,7 +4805,7 @@
      "paga": "Só depois de 10 dias juntos · sem voz nova (só texto)",
      "status": "ideia",
      "ref": "nosso · .esp: missões novas",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 23,
@@ -4815,7 +4815,7 @@
      "paga": "TALVEZ · 1 a 2 GB de voz: conferir a memória do Switch e testar sozinho primeiro",
      "status": "ideia",
      "ref": "PC · Nexus SSE 7451 · Kris Takahashi (Thuggysmurf)",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 24,
@@ -4825,7 +4825,7 @@
      "paga": "TALVEZ · terra nova pesa: conferir memória e tempo de carregar",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"Falskaar\") · AlexanderJVelicky",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 25,
@@ -4835,7 +4835,7 @@
      "paga": "SERVE NO SWITCH · já tem dublagem PT-BR (Nexus SSE 110574)",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"Wyrmstooth\") · Jonx0r",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 26,
@@ -4845,7 +4845,7 @@
      "paga": "TALVEZ · o mais pesado (~2,5 GB): testar sozinho, pode travar com outros mods grandes",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"Beyond Skyrim Bruma\") · equipe Beyond Skyrim",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 27,
@@ -4855,7 +4855,7 @@
      "paga": "TALVEZ · precisa testar no Switch · fala em inglês",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"The Forgotten City\") · Modern Storyteller",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 28,
@@ -4865,7 +4865,7 @@
      "paga": "SERVE NO SWITCH (conferir) · texto para traduzir",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"Cutting Room Floor\") · Arthmoor",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 29,
@@ -4875,7 +4875,7 @@
      "paga": "TALVEZ · precisa testar no Switch",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"Helgen Reborn\")",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 30,
@@ -4885,7 +4885,7 @@
      "paga": "TALVEZ · terra nova: conferir memória",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"Moonpath to Elsweyr\")",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 31,
@@ -4895,7 +4895,7 @@
      "paga": "TALVEZ · precisa testar no Switch",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"Clockwork\")",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 32,
@@ -4905,7 +4905,7 @@
      "paga": "TALVEZ · muito grande: pesa na memória do Switch",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"Vigilant\")",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 33,
@@ -4915,7 +4915,7 @@
      "paga": "TALVEZ · precisa testar no Switch",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"Missives\")",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 34,
@@ -4925,7 +4925,7 @@
      "paga": "TALVEZ / PESADO · 1,5 a 3 GB · usar versão sem SKSE · pode pesar junto com o 3DNPC · dublagem PT-BR da Moonody",
      "status": "ideia",
      "ref": "PC · Nexus SSE 11802 · icecreamassassin",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 35,
@@ -4935,7 +4935,7 @@
      "paga": "SERVE NO SWITCH · com textura reduzida para 1K",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"Zim's Immersive Artifacts\") · Zim",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 36,
@@ -4945,7 +4945,7 @@
      "paga": "TALVEZ · muita textura: reduzir para 1K",
      "status": "ideia",
      "ref": "PC · Nexus SSE 3479 · Hothtrooper44",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 37,
@@ -4955,7 +4955,7 @@
      "paga": "TALVEZ · reduzir texturas para 1K",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"Immersive Weapons\") · Hothtrooper44 e equipe",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 38,
@@ -4965,7 +4965,7 @@
      "paga": "SERVE NO SWITCH · texto para traduzir",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"Apocalypse\") · Enai Siaion",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 39,
@@ -4975,7 +4975,7 @@
      "paga": "SERVE NO SWITCH · texto para traduzir",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"Summermyst\") · Enai Siaion",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 40,
@@ -4985,7 +4985,7 @@
      "paga": "SERVE NO SWITCH (1 ou 2 talentos não funcionam sem SKSE) · mexe em combate: opcional",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"Ordinator\") · Enai Siaion",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 41,
@@ -4995,7 +4995,7 @@
      "paga": "SERVE NO SWITCH (conferir) · texto para traduzir",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"Thunderchild\") · Enai Siaion",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 42,
@@ -5005,7 +5005,7 @@
      "paga": "TALVEZ · precisa testar no Switch",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"Wintersun\") · Enai Siaion",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 43,
@@ -5015,7 +5015,7 @@
      "paga": "SERVE NO SWITCH (conferir)",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"Andromeda\") · Enai Siaion",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 44,
@@ -5025,7 +5025,7 @@
      "paga": "TALVEZ · precisa testar no Switch",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"Undeath\") · Enai Siaion",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 45,
@@ -5035,7 +5035,7 @@
      "paga": "SERVE NO SWITCH (conferir)",
      "status": "ideia",
      "ref": "PC · Nexus (buscar \"Imperious\") · Enai Siaion",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 46,
@@ -5045,7 +5045,7 @@
      "paga": "Só se o NSP for a Anniversary · texto para traduzir",
      "status": "ideia",
      "ref": "Creation oficial · skyrim_aoc.ccc",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 47,
@@ -5055,7 +5055,7 @@
      "paga": "Só se o NSP for a Anniversary · texto para traduzir",
      "status": "ideia",
      "ref": "Creation oficial · skyrim_aoc.ccc",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 48,
@@ -5065,7 +5065,7 @@
      "paga": "Só se o NSP for a Anniversary · texto para traduzir",
      "status": "ideia",
      "ref": "Creation oficial · skyrim_aoc.ccc",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 49,
@@ -5075,7 +5075,7 @@
      "paga": "Só se o NSP for a Anniversary · texto para traduzir",
      "status": "ideia",
      "ref": "Creation oficial · skyrim_aoc.ccc",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 50,
@@ -5085,7 +5085,7 @@
      "paga": "Só se o NSP for a Anniversary · texto para traduzir",
      "status": "ideia",
      "ref": "Creation oficial · skyrim_aoc.ccc",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 51,
@@ -5095,7 +5095,7 @@
      "paga": "Só se o NSP for a Anniversary · texto para traduzir",
      "status": "ideia",
      "ref": "Creation oficial · skyrim_aoc.ccc",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 52,
@@ -5105,7 +5105,7 @@
      "paga": "Só se o NSP for a Anniversary · texto para traduzir",
      "status": "ideia",
      "ref": "Creation oficial · skyrim_aoc.ccc",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 53,
@@ -5115,7 +5115,7 @@
      "paga": "Só se o NSP for a Anniversary",
      "status": "ideia",
      "ref": "Creation oficial · skyrim_aoc.ccc",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 54,
@@ -5125,7 +5125,7 @@
      "paga": "Só se o NSP for a Anniversary",
      "status": "ideia",
      "ref": "Creation oficial · skyrim_aoc.ccc",
-     "voto": ""
+     "voto": "dispensa"
     },
     {
      "n": 55,
@@ -5135,7 +5135,7 @@
      "paga": "Os Sacerdotes Dragão ficam mais fortes",
      "status": "ideia",
      "ref": "nosso · .esp: encantamentos das máscaras + script",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 56,
@@ -5145,7 +5145,7 @@
      "paga": "Cultistas rivais aparecem nas estradas",
      "status": "ideia",
      "ref": "nosso · .esp: encantamentos + script",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 57,
@@ -5155,7 +5155,7 @@
      "paga": "Cada baú é guardado por um chefe draugr",
      "status": "ideia",
      "ref": "nosso · .esp: itens + baús + listas de inimigos",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 58,
@@ -5165,7 +5165,7 @@
      "paga": "Dragões com +20% de vida",
      "status": "ideia",
      "ref": "nosso · .esp: lista de saque + receitas de forja",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 59,
@@ -5185,7 +5185,7 @@
      "paga": "Precisa de 10 peças anãs raras e ele não sobe de nível",
      "status": "ideia",
      "ref": "nosso · .esp: seguidor novo + missão",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 61,
@@ -5195,7 +5195,7 @@
      "paga": "Os livros saem das estantes das casas e vão para masmorras",
      "status": "ideia",
      "ref": "nosso · .esp: livros + script",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 62,
@@ -5215,7 +5215,7 @@
      "paga": "A segunda só a partir do nível 25",
      "status": "ideia",
      "ref": "nosso · .esp: script das pedras",
-     "voto": ""
+     "voto": "amei"
     }
    ],
    "pacote": null
@@ -5225,309 +5225,379 @@
    "nome": "Dragon's Dogma: Dark Arisen",
    "emoji": "🛡️",
    "cor": "#8a3324",
-   "tid": "(ver ao abrir)",
-   "resumo": "O Arisen e seus peões (companheiros criados por você) contra o dragão Grigori, em Gransys e na ilha Bitterblack. Não tem PT-BR oficial nem dublagem de fã.",
-   "dados": "No PC os mods trocam arquivos .arc (nativePC/rom); no Switch os mesmos .arc ficam no romfs. Nenhum mod de .arc foi testado no Switch: o primeiro passo é abrir um .arc com ARCtool ou Gibbed.MT. Mod com dinput8.dll não serve.",
+   "tid": "010032C00AC58000",
+   "resumo": "O Arisen e seus peões (companheiros criados por você) contra o dragão Grigori, em Gransys e na ilha Bitterblack. Tradução PT-BR nossa JÁ FEITA (NSP v1 no Drive, 01/12). Aqui: 📥 mods de PC que você baixa no Nexus (eu converto para o Switch) e 💡/🔧 mods que eu mesmo faço.",
+   "dados": "Aberto em 01/12: os .arc do Switch (Oodle em blocos) eu já abro e gravo; texto (.gmd) e imagens (.tex do Switch) já funcionam. As tabelas do jogo (itens, inimigos, lojas, habilidades) ainda não foram estudadas. Mods de PC do Nexus: os .arc do PC têm de ser convertidos (compressão e texturas); nenhum foi testado no Switch ainda, então todo 📥 é TALVEZ até o teste. Mod que precisa de dinput8.dll, ENB ou ReShade não serve no Switch.",
    "mods": [
     {
      "n": 1,
      "emoji": "🇧🇷",
      "nome": "Tradução PT-BR do Texto",
-     "ganha": "Dragon's Dogma inteiro em português do Brasil: menus, missões e falas dos peões",
-     "paga": "O jogo não tem PT-BR oficial: trabalho grande, feito por nós · conferir onde fica o texto no Switch",
-     "status": "ideia",
-     "ref": "nosso · arquivos de texto (.gmd) dentro dos .arc",
-     "voto": ""
+     "ganha": "O jogo inteiro em português: menus, missões, falas, imagens de menu e manual",
+     "paga": "Os créditos ficaram em inglês",
+     "status": "achado",
+     "ref": "JÁ FEITO · NSP PT-BR v1 no Drive (01/12)",
+     "voto": "amei"
     },
     {
      "n": 2,
-     "emoji": "📝",
-     "nome": "Tradução de Fã (CoringaK)",
-     "ganha": "Tradução de texto PT-BR já feita para PC (2025): base para comparar e acelerar a nossa",
-     "paga": "TALVEZ · página não confirmada (talvez mods/672) · o formato do PC pode ser diferente do Switch",
-     "status": "ideia",
-     "ref": "PC · Nexus Dragon's Dogma (buscar \"PT-BR\") · CoringaK",
+     "emoji": "📜",
+     "nome": "Créditos em Português",
+     "ganha": "Páginas de créditos do manual e créditos finais do jogo em português (cargos traduzidos)",
+     "paga": "Os nomes das pessoas ficam como estão",
+     "status": "achado",
+     "ref": "EU FAÇO · manual_07..12 (dd_manual.py) + edbook/end1/end2 (.tex)",
      "voto": ""
     },
     {
      "n": 3,
-     "emoji": "🗾",
-     "nome": "Vozes Japonesas",
-     "ganha": "Troca as vozes em inglês pelas japonesas",
-     "paga": "TALVEZ · não é PT-BR · arquivos de som grandes",
-     "status": "ideia",
-     "ref": "PC · Nexus Dragon's Dogma 108",
-     "voto": ""
+     "emoji": "💬",
+     "nome": "Peões Tagarelas",
+     "ganha": "As falas dos peões ficam mais vivas: comentários novos sobre lugares, monstros e o Arisen",
+     "paga": "Só troca o texto de falas que já existem (a voz em inglês continua a mesma)",
+     "status": "achado",
+     "ref": "EU FAÇO · .gmd das falas dos peões (lang_eng.arc)",
+     "voto": "amei+menos"
     },
     {
      "n": 4,
-     "emoji": "🎞️",
-     "nome": "60 FPS",
-     "ganha": "O jogo roda a 60 quadros por segundo",
-     "paga": "SERVE NO SWITCH (pronto) · pode cair de quadros em lugares cheios",
-     "status": "ideia",
-     "ref": "Switch · gamebrew.org (Dragons Dogma 60 FPS hack Switch)",
+     "emoji": "📖",
+     "nome": "Livros com História",
+     "ganha": "Os livros e cartas do jogo ganham trechos extras contando a história de Gransys",
+     "paga": "Só texto; não muda missão",
+     "status": "achado",
+     "ref": "EU FAÇO · .gmd dos livros (lang_eng.arc)",
      "voto": ""
     },
     {
      "n": 5,
-     "emoji": "🗡️",
-     "nome": "Greatsword MAX",
-     "ganha": "O Guerreiro vira uma classe nova: golpes novos, escudo, rolamento e contra-ataque",
-     "paga": "TALVEZ · formato .arc do Switch · conferir na página se não usa DLL",
+     "emoji": "🌙",
+     "nome": "Noite Perigosa",
+     "ganha": "De noite os baús e inimigos soltam o dobro de saque",
+     "paga": "De noite os inimigos ficam bem mais fortes",
      "status": "ideia",
-     "ref": "PC · Nexus Dragon's Dogma 474",
+     "ref": "EU FAÇO · tabelas de inimigos e saque (.arc)",
      "voto": ""
     },
     {
      "n": 6,
-     "emoji": "👊",
-     "nome": "Unarmed Combat",
-     "ganha": "Estilo de luta novo: chutes elementais, deslizes e bloqueio com contra-golpe",
-     "paga": "TALVEZ · formato .arc",
+     "emoji": "🛒",
+     "nome": "Mercador Itinerante",
+     "ganha": "Um vendedor do acampamento passa a vender itens raros que mudam toda semana do jogo",
+     "paga": "Preços bem altos",
      "status": "ideia",
-     "ref": "PC · Nexus Dragon's Dogma 602",
+     "ref": "EU FAÇO · tabela de loja (.arc)",
      "voto": ""
     },
     {
      "n": 7,
-     "emoji": "🖤",
-     "nome": "Berserk Equipment Restored",
-     "ganha": "Armadura Berserker e a espada Matadora de Dragões, do anime Berserk",
-     "paga": "TALVEZ · modelos e texturas em .arc · bom primeiro teste no Switch",
+     "emoji": "🧪",
+     "nome": "Alquimia Ousada",
+     "ganha": "Combinações novas de itens: poções e flechas especiais",
+     "paga": "Precisam de ingredientes raros",
      "status": "ideia",
-     "ref": "PC · Nexus Dragon's Dogma 776",
+     "ref": "EU FAÇO · tabela de combinação de itens",
      "voto": ""
     },
     {
      "n": 8,
      "emoji": "🔥",
-     "nome": "Spell Mod Pack",
-     "ganha": "Magias novas e fortes, cada uma instalada separada",
-     "paga": "TALVEZ · formato .arc",
+     "nome": "Encantamento Duradouro",
+     "ganha": "Encantamento de arma (fogo, gelo, raio) dura o dobro do tempo",
+     "paga": "Lançar o encantamento gasta mais vigor",
      "status": "ideia",
-     "ref": "PC · Nexus Dragon's Dogma 379",
+     "ref": "EU FAÇO · dados das magias de encantamento",
      "voto": ""
     },
     {
      "n": 9,
-     "emoji": "🛡️",
-     "nome": "Magick Shield's Skills EX",
-     "ganha": "O escudo mágico ganha contra-golpe com magia e investida que solta feitiço",
-     "paga": "TALVEZ · formato .arc",
-     "status": "ideia",
-     "ref": "PC · Nexus Dragon's Dogma 571",
-     "voto": ""
-    },
-    {
-     "n": 10,
-     "emoji": "🏹",
-     "nome": "Magick Bow Modification Pack",
-     "ganha": "O arco mágico solta mais flechas e as teleguiadas ricocheteiam no chão",
-     "paga": "TALVEZ · formato .arc",
-     "status": "ideia",
-     "ref": "PC · Nexus Dragon's Dogma 592",
-     "voto": ""
-    },
-    {
-     "n": 11,
-     "emoji": "💥",
-     "nome": "Longbow Skills Mod Pack",
-     "ganha": "Flechas explosivas maiores, flechas com elemento e habilidades melhores",
-     "paga": "TALVEZ · formato .arc",
-     "status": "ideia",
-     "ref": "PC · Nexus Dragon's Dogma 608",
-     "voto": ""
-    },
-    {
-     "n": 12,
-     "emoji": "🧊",
-     "nome": "Frigor EX",
-     "ganha": "A magia de gelo cria plataformas empilháveis e uma barreira: vira ferramenta de exploração",
-     "paga": "TALVEZ · formato .arc",
-     "status": "ideia",
-     "ref": "PC · Nexus Dragon's Dogma 533",
-     "voto": ""
-    },
-    {
-     "n": 13,
-     "emoji": "🌍",
-     "nome": "World Difficulty",
-     "ganha": "Inimigos novos em lugares novos, chefes diferentes e um Novo Jogo+ remixado",
-     "paga": "TALVEZ · formato .arc · deixa mais difícil: se ficar punitivo, tirar",
-     "status": "ideia",
-     "ref": "PC · Nexus Dragon's Dogma 378",
-     "voto": ""
-    },
-    {
-     "n": 14,
-     "emoji": "🎁",
-     "nome": "Greater Rewards",
-     "ganha": "Prêmios maiores nas missões principais e secundárias",
-     "paga": "TALVEZ · formato .arc · mexe em ouro e itens: opcional",
-     "status": "ideia",
-     "ref": "PC · Nexus Dragon's Dogma 371",
-     "voto": ""
-    },
-    {
-     "n": 15,
-     "emoji": "🦘",
-     "nome": "Jump",
-     "ganha": "Pulo mais alto e escalada melhor: abre caminhos novos no mapa",
-     "paga": "TALVEZ · formato .arc",
-     "status": "ideia",
-     "ref": "PC · Nexus Dragon's Dogma 53",
-     "voto": ""
-    },
-    {
-     "n": 16,
-     "emoji": "💬",
-     "nome": "Peões Tagarelas",
-     "ganha": "Os peões ganham falas novas: comentam lugares, contam histórias e avisam de baú escondido",
-     "paga": "A dica de baú só vale para lugar onde o peão já esteve",
-     "status": "ideia",
-     "ref": "nosso · .gmd das falas dos peões",
-     "voto": ""
-    },
-    {
-     "n": 17,
      "emoji": "💘",
      "nome": "Amado Escolhido",
      "ganha": "Escolher quem vira seu Amado (o romance do jogo) com um presente único",
      "paga": "O presente só sai de uma missão nova",
      "status": "ideia",
-     "ref": "nosso · afinidade + item novo",
-     "voto": ""
+     "ref": "EU FAÇO · afinidade + item novo",
+     "voto": "amei"
     },
     {
-     "n": 18,
+     "n": 10,
      "emoji": "🏕️",
      "nome": "Começo Direto",
      "ganha": "Pula o prólogo e começa no Acampamento Encontro, com o peão principal já criado",
      "paga": "Perde os itens do prólogo",
      "status": "ideia",
-     "ref": "nosso · .arc da missão inicial",
-     "voto": ""
+     "ref": "EU FAÇO · .arc da missão inicial",
+     "voto": "dispensa"
     },
     {
-     "n": 19,
+     "n": 11,
      "emoji": "🎓",
      "nome": "Vocações Híbridas Cedo",
      "ganha": "Assassino, Arqueiro Mago e Cavaleiro Místico liberados desde o começo",
      "paga": "Começam sem nenhuma habilidade aprendida",
      "status": "ideia",
-     "ref": "nosso · tabela de vocações",
-     "voto": ""
+     "ref": "EU FAÇO · tabela de vocações",
+     "voto": "amei+menos"
     },
     {
-     "n": 20,
+     "n": 12,
      "emoji": "💎",
      "nome": "Pedra Desperta em Dobro",
      "ganha": "Fragmentos de Pedra Desperta em dobro nos baús escondidos",
      "paga": "Os baús ficam em lugares mais altos e escondidos",
      "status": "ideia",
-     "ref": "nosso · tabelas de baú (.arc)",
-     "voto": ""
+     "ref": "EU FAÇO · tabelas de baú (.arc)",
+     "voto": "amei+menos"
     },
     {
-     "n": 21,
+     "n": 13,
      "emoji": "🔮",
      "nome": "Portcristais Escondidos",
      "ganha": "3 portcristais novos escondidos no mapa (pontos de viagem rápida)",
      "paga": "Cada um guardado por um monstro grande (ciclope, quimera, grifo)",
      "status": "ideia",
-     "ref": "nosso · .arc de mapa + itens",
-     "voto": ""
+     "ref": "EU FAÇO · .arc de mapa + itens",
+     "voto": "amei"
     },
     {
-     "n": 22,
+     "n": 14,
      "emoji": "🐉",
      "nome": "Forja do Dragão Dupla",
      "ganha": "Equipamento \"Forjado pelo Dragão\" ganha um nível a mais",
      "paga": "Só depois de vencer o Grigori",
      "status": "ideia",
-     "ref": "nosso · tabela de melhoria de equipamento",
-     "voto": ""
+     "ref": "EU FAÇO · tabela de melhoria de equipamento",
+     "voto": "amei"
     },
     {
-     "n": 23,
+     "n": 15,
      "emoji": "🌑",
      "nome": "Bitterblack Abençoado",
      "ganha": "Equipamento amaldiçoado de Bitterblack vem com 1 bônus extra ao ser revelado",
      "paga": "A Morte aparece um pouco mais cedo em Bitterblack",
      "status": "ideia",
-     "ref": "nosso · tabelas de saque de Bitterblack",
-     "voto": ""
+     "ref": "EU FAÇO · tabelas de saque de Bitterblack",
+     "voto": "amei+menos"
     },
     {
-     "n": 24,
+     "n": 16,
      "emoji": "🏆",
      "nome": "Troféus de Caça",
      "ganha": "Cada monstro grande solta um troféu; juntar 10 diferentes dá um anel único",
      "paga": "Os troféus pesam na mochila",
      "status": "ideia",
-     "ref": "nosso · itens novos + saque",
-     "voto": ""
+     "ref": "EU FAÇO · itens novos + saque",
+     "voto": "amei+menos"
     },
     {
-     "n": 25,
+     "n": 17,
      "emoji": "🗝️",
      "nome": "Arsenal Escondido",
      "ganha": "Armas e armaduras de Bitterblack aparecem, raras, em baús de Gransys",
      "paga": "Só nos baús mais perigosos",
      "status": "ideia",
-     "ref": "nosso · tabelas de baú",
-     "voto": ""
+     "ref": "EU FAÇO · tabelas de baú",
+     "voto": "amei"
     },
     {
-     "n": 26,
+     "n": 18,
      "emoji": "🐲",
      "nome": "Escamas Raras",
      "ganha": "Drakes e wyrms soltam escama rara para forjar equipamento",
      "paga": "Eles têm +20% de vida",
      "status": "ideia",
-     "ref": "nosso · saque + vida dos dragões",
-     "voto": ""
+     "ref": "EU FAÇO · saque + vida dos dragões",
+     "voto": "amei+menos"
     },
     {
-     "n": 27,
+     "n": 19,
      "emoji": "🧠",
      "nome": "Peão de Duas Inclinações",
      "ganha": "O peão principal segue 2 inclinações ao mesmo tempo (ex.: Desafiador + Guardião)",
      "paga": "Cada inclinação vale metade",
      "status": "ideia",
-     "ref": "nosso · dados dos peões",
-     "voto": ""
+     "ref": "EU FAÇO · dados dos peões",
+     "voto": "amei+menos"
     },
     {
-     "n": 28,
+     "n": 20,
      "emoji": "📋",
      "nome": "Missões Novas do Quadro",
      "ganha": "Missões novas nos quadros do Acampamento e de Gran Soren, com prêmio único",
      "paga": "Só texto, sem voz nova",
      "status": "ideia",
-     "ref": "nosso · .gmd + dados de missão",
-     "voto": ""
+     "ref": "EU FAÇO · .gmd + dados de missão",
+     "voto": "amei"
     },
     {
-     "n": 29,
+     "n": 21,
      "emoji": "🗺️",
      "nome": "Cartógrafo",
      "ganha": "Explorar todos os pontos de uma região dá um item raro",
      "paga": "Precisa achar todos os pontos daquela região",
      "status": "ideia",
-     "ref": "nosso · script/flags de mapa",
-     "voto": ""
+     "ref": "EU FAÇO · flags de mapa",
+     "voto": "amei"
     },
     {
-     "n": 30,
+     "n": 22,
      "emoji": "🎒",
      "nome": "Equipamento de Partida",
      "ganha": "Começa com 1 peça rara sorteada",
      "paga": "Só dá para usar a partir do nível 10",
      "status": "ideia",
-     "ref": "nosso · itens iniciais",
+     "ref": "EU FAÇO · itens iniciais",
+     "voto": "amei+menos"
+    },
+    {
+     "n": 23,
+     "emoji": "🗡️",
+     "nome": "Greatsword MAX",
+     "ganha": "O Guerreiro vira uma classe nova: golpes novos, escudo, rolamento e contra-ataque",
+     "paga": "TALVEZ no Switch (mexe em animações) · muda o Guerreiro de vez",
+     "status": "nexus",
+     "ref": "nexusmods.com/dragonsdogma/mods/474",
+     "voto": "amei"
+    },
+    {
+     "n": 24,
+     "emoji": "👊",
+     "nome": "Unarmed Combat",
+     "ganha": "Estilo de luta novo: chutes elementais, deslizes e bloqueio com contra-golpe",
+     "paga": "TALVEZ no Switch (troca animações)",
+     "status": "nexus",
+     "ref": "nexusmods.com/dragonsdogma/mods/602",
+     "voto": "amei"
+    },
+    {
+     "n": 25,
+     "emoji": "🖤",
+     "nome": "Berserk Equipment Restored",
+     "ganha": "Armadura Berserker e a espada Matadora de Dragões, do anime Berserk",
+     "paga": "TALVEZ (modelos e texturas do PC) · bom primeiro teste",
+     "status": "nexus",
+     "ref": "nexusmods.com/dragonsdogma/mods/776",
+     "voto": "amei"
+    },
+    {
+     "n": 26,
+     "emoji": "🔥",
+     "nome": "Spell Mod Pack",
+     "ganha": "Magias novas e fortes, cada uma instalada separada",
+     "paga": "TALVEZ · algumas magias ficam fortes demais: escolher poucas",
+     "status": "nexus",
+     "ref": "nexusmods.com/dragonsdogma/mods/379",
+     "voto": "amei"
+    },
+    {
+     "n": 27,
+     "emoji": "🛡️",
+     "nome": "Magick Shield's Skills EX",
+     "ganha": "O escudo mágico ganha contra-golpe com magia e investida que solta feitiço",
+     "paga": "TALVEZ · só para Cavaleiro Místico",
+     "status": "nexus",
+     "ref": "nexusmods.com/dragonsdogma/mods/571",
+     "voto": "amei"
+    },
+    {
+     "n": 28,
+     "emoji": "🏹",
+     "nome": "Magick Bow Modification Pack",
+     "ganha": "O arco mágico solta mais flechas e as teleguiadas ricocheteiam no chão",
+     "paga": "TALVEZ · só para Arqueiro Mago",
+     "status": "nexus",
+     "ref": "nexusmods.com/dragonsdogma/mods/592",
+     "voto": "amei"
+    },
+    {
+     "n": 29,
+     "emoji": "💥",
+     "nome": "Longbow Skills Mod Pack",
+     "ganha": "Flechas explosivas maiores, flechas com elemento e habilidades melhores",
+     "paga": "TALVEZ · só para Ranger",
+     "status": "nexus",
+     "ref": "nexusmods.com/dragonsdogma/mods/608",
+     "voto": "amei"
+    },
+    {
+     "n": 30,
+     "emoji": "🧊",
+     "nome": "Frigor EX",
+     "ganha": "A magia de gelo cria plataformas empilháveis e uma barreira: vira ferramenta de exploração",
+     "paga": "TALVEZ · só para Feiticeiro",
+     "status": "nexus",
+     "ref": "nexusmods.com/dragonsdogma/mods/533",
+     "voto": "amei"
+    },
+    {
+     "n": 31,
+     "emoji": "✨",
+     "nome": "Cast Faster",
+     "ganha": "A habilidade Articulação (Articulacy) acelera a magia em 20/50/90%",
+     "paga": "TALVEZ · magos ficam bem mais rápidos",
+     "status": "nexus",
+     "ref": "nexusmods.com/dragonsdogma/mods/113",
      "voto": ""
+    },
+    {
+     "n": 32,
+     "emoji": "🌍",
+     "nome": "World Difficulty",
+     "ganha": "Inimigos novos em lugares novos, chefes diferentes e um Novo Jogo+ remixado",
+     "paga": "TALVEZ · deixa mais difícil: se ficar punitivo, tirar",
+     "status": "nexus",
+     "ref": "nexusmods.com/dragonsdogma/mods/378",
+     "voto": "amei"
+    },
+    {
+     "n": 33,
+     "emoji": "🎁",
+     "nome": "Greater Rewards",
+     "ganha": "Prêmios maiores nas missões principais e secundárias",
+     "paga": "TALVEZ · mexe em ouro e itens: opcional",
+     "status": "nexus",
+     "ref": "nexusmods.com/dragonsdogma/mods/371",
+     "voto": "amei"
+    },
+    {
+     "n": 34,
+     "emoji": "🦘",
+     "nome": "Jump",
+     "ganha": "Pulo mais alto e escalada melhor: abre caminhos novos no mapa",
+     "paga": "TALVEZ · pode deixar pular por cima de lugar que o jogo não esperava",
+     "status": "nexus",
+     "ref": "nexusmods.com/dragonsdogma/mods/53",
+     "voto": ""
+    },
+    {
+     "n": 35,
+     "emoji": "🔦",
+     "nome": "Don't Blind Me",
+     "ganha": "A lanterna e o brilho das magias deixam de cegar à noite e nas cavernas",
+     "paga": "TALVEZ · só visual",
+     "status": "nexus",
+     "ref": "nexusmods.com/dragonsdogma/mods/39",
+     "voto": ""
+    },
+    {
+     "n": 36,
+     "emoji": "🗾",
+     "nome": "Vozes Japonesas",
+     "ganha": "Troca as vozes em inglês pelas japonesas (o texto continua em português)",
+     "paga": "TALVEZ · arquivos de som muito grandes",
+     "status": "nexus",
+     "ref": "nexusmods.com/dragonsdogma/mods/108",
+     "voto": "amei"
+    },
+    {
+     "n": 37,
+     "emoji": "🎞️",
+     "nome": "60 FPS",
+     "ganha": "O jogo roda a 60 quadros por segundo",
+     "paga": "Feito para Switch (não precisa converter) · conferir se é para a versão 1.0.1 · pode cair de quadros",
+     "status": "nexus",
+     "ref": "gamebrew.org/wiki/Dragons_Dogma_-_Dark_Arisen_60_FPS_hack_Switch",
+     "voto": "amei"
     }
    ],
    "pacote": null
@@ -5589,7 +5659,7 @@
      "paga": "TALVEZ · precisa portar",
      "status": "ideia",
      "ref": "PC · Nexus DSR 255",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 6,
@@ -5599,7 +5669,7 @@
      "paga": "TALVEZ · gerar no PC e portar",
      "status": "ideia",
      "ref": "PC · Nexus DSR 165 · thefifthmatt",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 7,
@@ -5619,7 +5689,7 @@
      "paga": "SERVE NO SWITCH (feito para Switch) · arquivo maior",
      "status": "ideia",
      "ref": "Switch · Nexus DSR 105",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 9,
@@ -5639,7 +5709,7 @@
      "paga": "SERVE NO SWITCH (pronto) · pode cair de quadros em lugares cheios",
      "status": "ideia",
      "ref": "Switch · hack de 60 FPS",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 11,
@@ -5649,7 +5719,7 @@
      "paga": "TALVEZ / DIFÍCIL · sons e vídeos ficam dentro do dvdbnd0.bdt: precisa reempacotar · vídeos do PC podem estar em outro formato",
      "status": "ideia",
      "ref": "PC · Nexus DSR 759",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 12,
@@ -5669,7 +5739,7 @@
      "paga": "A missão dele tem mais passos",
      "status": "ideia",
      "ref": "nosso · eventos + falas",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 14,
@@ -5689,7 +5759,7 @@
      "paga": "Peças avulsas ficam um pouco mais fracas",
      "status": "ideia",
      "ref": "nosso · param de armadura + efeitos",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 16,
@@ -5699,7 +5769,7 @@
      "paga": "Chefes com +15% de vida",
      "status": "ideia",
      "ref": "nosso · saque dos chefes + vida",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 17,
@@ -5709,7 +5779,7 @@
      "paga": "Há mais mímicos",
      "status": "ideia",
      "ref": "nosso · saque + mapa",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 18,
