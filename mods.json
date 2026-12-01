@@ -11449,6 +11449,2646 @@
    ],
    "pacote": null,
    "leva": 2
+  },
+  {
+   "id": "p4-nms",
+   "nome": "No Man's Sky",
+   "emoji": "🪐",
+   "cor": "#1f6b5a",
+   "tid": "",
+   "resumo": "Universo infinito para explorar, construir bases e pilotar naves. Você deu ★ e ♥.",
+   "dados": "Arquivos .pak com tabelas MBIN (o que os mods de PC trocam: recursos, naves, criaturas, clima).",
+   "plat": "ps4",
+   "mods": [
+    {
+     "n": 1,
+     "emoji": "⛏️",
+     "nome": "Mineração Farta",
+     "ganha": "Recursos rendem 50% mais",
+     "paga": "Tempestades mais frequentes",
+     "status": "ideia",
+     "ref": "MBIN: GcRealitySubstanceTable / clima",
+     "voto": ""
+    },
+    {
+     "n": 2,
+     "emoji": "🎒",
+     "nome": "Inventário Maior",
+     "ganha": "Exotraje com mais espaço desde o começo",
+     "paga": "Melhorias de espaço custam mais",
+     "status": "ideia",
+     "ref": "MBIN: inventário inicial",
+     "voto": ""
+    },
+    {
+     "n": 3,
+     "emoji": "🚀",
+     "nome": "Nave que Voa Longe",
+     "ganha": "Combustível do hiperpropulsor dura o dobro",
+     "paga": "Combustível mais caro",
+     "status": "ideia",
+     "ref": "MBIN: tecnologia da nave",
+     "voto": ""
+    },
+    {
+     "n": 4,
+     "emoji": "🛡️",
+     "nome": "Proteção Ambiental Longa",
+     "ganha": "Proteção contra frio e calor dura o dobro",
+     "paga": "Planetas extremos mais comuns",
+     "status": "ideia",
+     "ref": "MBIN: hazard",
+     "voto": ""
+    },
+    {
+     "n": 5,
+     "emoji": "🏠",
+     "nome": "Bases Sem Limite",
+     "ganha": "Limite de peças de base maior",
+     "paga": "O PS4 pode engasgar",
+     "status": "ideia",
+     "ref": "MBIN: base building",
+     "voto": ""
+    },
+    {
+     "n": 6,
+     "emoji": "🐾",
+     "nome": "Fauna Gigante",
+     "ganha": "Criaturas maiores e mais variadas",
+     "paga": "Mais perigosas",
+     "status": "ideia",
+     "ref": "MBIN: criaturas",
+     "voto": ""
+    },
+    {
+     "n": 7,
+     "emoji": "🌌",
+     "nome": "Céus Mais Bonitos",
+     "ganha": "Mais cores e nebulosas no espaço",
+     "paga": "Nada",
+     "status": "nexus",
+     "ref": "Nexus (PC): mods de céu/cores (MBIN) — dados, dá para trazer",
+     "voto": ""
+    },
+    {
+     "n": 8,
+     "emoji": "💰",
+     "nome": "Unidades Generosas",
+     "ganha": "Vender rende 30% mais",
+     "paga": "Comprar 20% mais caro",
+     "status": "ideia",
+     "ref": "MBIN: economia",
+     "voto": ""
+    },
+    {
+     "n": 9,
+     "emoji": "🔧",
+     "nome": "Tecnologia Barata",
+     "ganha": "Construir tecnologia custa menos recursos",
+     "paga": "Recursos raros mais raros",
+     "status": "ideia",
+     "ref": "MBIN: receitas",
+     "voto": ""
+    },
+    {
+     "n": 10,
+     "emoji": "⚡",
+     "nome": "Escudo Forte",
+     "ganha": "Escudo pessoal volta mais rápido",
+     "paga": "Sentinelas mais agressivas",
+     "status": "ideia",
+     "ref": "MBIN: escudo/sentinelas",
+     "voto": ""
+    },
+    {
+     "n": 11,
+     "emoji": "🤖",
+     "nome": "Sentinelas Calmas",
+     "ganha": "Sentinelas demoram mais a perseguir",
+     "paga": "Recompensa menor por destruí-las",
+     "status": "ideia",
+     "ref": "MBIN: sentinelas",
+     "voto": ""
+    },
+    {
+     "n": 12,
+     "emoji": "🛸",
+     "nome": "Naves Melhores à Venda",
+     "ganha": "Naves de classe S aparecem mais",
+     "paga": "Custam mais",
+     "status": "ideia",
+     "ref": "MBIN: naves",
+     "voto": ""
+    },
+    {
+     "n": 13,
+     "emoji": "🗺️",
+     "nome": "Descobertas Valiosas",
+     "ganha": "Descobrir espécies e lugares paga o dobro",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "MBIN: recompensas",
+     "voto": ""
+    },
+    {
+     "n": 14,
+     "emoji": "🌱",
+     "nome": "Fazenda Rápida",
+     "ganha": "Plantas crescem 2x mais rápido",
+     "paga": "Rendem um pouco menos",
+     "status": "ideia",
+     "ref": "MBIN: plantas",
+     "voto": ""
+    },
+    {
+     "n": 15,
+     "emoji": "🧪",
+     "nome": "Refinaria Rápida",
+     "ganha": "Refinar leva metade do tempo",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "MBIN: refinaria",
+     "voto": ""
+    },
+    {
+     "n": 16,
+     "emoji": "🚙",
+     "nome": "Veículos Rápidos",
+     "ganha": "Exoveículos 30% mais rápidos",
+     "paga": "Gastam mais combustível",
+     "status": "ideia",
+     "ref": "MBIN: veículos",
+     "voto": ""
+    },
+    {
+     "n": 17,
+     "emoji": "💥",
+     "nome": "Batalhas Espaciais Maiores",
+     "ganha": "Piratas com mais saque",
+     "paga": "Atacam mais",
+     "status": "ideia",
+     "ref": "MBIN: piratas",
+     "voto": ""
+    },
+    {
+     "n": 18,
+     "emoji": "🔭",
+     "nome": "Visor Melhor",
+     "ganha": "Scanner alcança mais longe",
+     "paga": "Recarga maior",
+     "status": "ideia",
+     "ref": "MBIN: scanner",
+     "voto": ""
+    },
+    {
+     "n": 19,
+     "emoji": "🌧️",
+     "nome": "Clima Brando",
+     "ganha": "Tempestades mais raras",
+     "paga": "Menos recursos raros de tempestade",
+     "status": "ideia",
+     "ref": "MBIN: clima",
+     "voto": ""
+    },
+    {
+     "n": 20,
+     "emoji": "🗣️",
+     "nome": "Línguas Rápidas",
+     "ganha": "Aprender palavras alienígenas 2x mais rápido",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "MBIN: palavras",
+     "voto": ""
+    },
+    {
+     "n": 21,
+     "emoji": "🛠️",
+     "nome": "Fragata Forte",
+     "ganha": "Expedições de fragata dão mais",
+     "paga": "Fragatas se danificam mais",
+     "status": "ideia",
+     "ref": "MBIN: fragatas",
+     "voto": ""
+    },
+    {
+     "n": 22,
+     "emoji": "🎨",
+     "nome": "Aparência Livre",
+     "ganha": "Mais peças de roupa liberadas",
+     "paga": "Nada",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    },
+    {
+     "n": 23,
+     "emoji": "🌍",
+     "nome": "Planetas Exuberantes",
+     "ganha": "Mais planetas cheios de vida",
+     "paga": "Menos planetas extremos (menos desafio)",
+     "status": "nexus",
+     "ref": "Nexus (PC): mods de geração de planetas (MBIN)",
+     "voto": ""
+    },
+    {
+     "n": 24,
+     "emoji": "♾️",
+     "nome": "Vida Infinita",
+     "ganha": "Não morre",
+     "paga": "Trapaça pura",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    },
+    {
+     "n": 25,
+     "emoji": "💵",
+     "nome": "Unidades no Máximo",
+     "ganha": "Dinheiro cheio na hora",
+     "paga": "Tira a graça da economia",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    }
+   ],
+   "pacote": null,
+   "leva": 3
+  },
+  {
+   "id": "p4-thief",
+   "nome": "Thief (2014)",
+   "emoji": "🗝️",
+   "cor": "#2b2b3a",
+   "tid": "",
+   "resumo": "Garrett, o mestre ladrão, na Cidade sombria. Furtividade pura. Você deu ★ e ♥.",
+   "dados": "Unreal Engine 3: tabelas de itens, foco e IA em pacotes .upk.",
+   "plat": "ps4",
+   "mods": [
+    {
+     "n": 1,
+     "emoji": "👁️",
+     "nome": "Foco Duradouro",
+     "ganha": "O Foco (visão especial) dura o dobro",
+     "paga": "Mais caro de recarregar",
+     "status": "ideia",
+     "ref": "pacotes: Focus",
+     "voto": ""
+    },
+    {
+     "n": 2,
+     "emoji": "🌑",
+     "nome": "Sombras Mais Escuras",
+     "ganha": "Guardas te veem menos no escuro",
+     "paga": "Mais guardas",
+     "status": "ideia",
+     "ref": "IA: percepção",
+     "voto": ""
+    },
+    {
+     "n": 3,
+     "emoji": "💰",
+     "nome": "Saque Gordo",
+     "ganha": "Objetos valem 50% mais",
+     "paga": "Equipamento mais caro",
+     "status": "ideia",
+     "ref": "economia",
+     "voto": ""
+    },
+    {
+     "n": 4,
+     "emoji": "🏹",
+     "nome": "Flechas Especiais Baratas",
+     "ganha": "Flechas de água e corda mais baratas",
+     "paga": "Carrega menos de cada",
+     "status": "ideia",
+     "ref": "loja",
+     "voto": ""
+    },
+    {
+     "n": 5,
+     "emoji": "🔓",
+     "nome": "Arrombar Rápido",
+     "ganha": "Fechaduras abrem mais rápido",
+     "paga": "Faz mais barulho",
+     "status": "ideia",
+     "ref": "minigame de fechadura",
+     "voto": ""
+    },
+    {
+     "n": 6,
+     "emoji": "🔇",
+     "nome": "Passo Silencioso",
+     "ganha": "Andar em vidro e água faz menos barulho",
+     "paga": "Anda mais devagar",
+     "status": "ideia",
+     "ref": "ruído",
+     "voto": ""
+    },
+    {
+     "n": 7,
+     "emoji": "🧠",
+     "nome": "Guarda Esquecido",
+     "ganha": "Guardas desistem de procurar mais cedo",
+     "paga": "Ficam alertas por mais tempo depois",
+     "status": "ideia",
+     "ref": "IA",
+     "voto": ""
+    },
+    {
+     "n": 8,
+     "emoji": "🛡️",
+     "nome": "Garrett Resistente",
+     "ganha": "Mais vida",
+     "paga": "Menos itens de cura",
+     "status": "ideia",
+     "ref": "stats",
+     "voto": ""
+    },
+    {
+     "n": 9,
+     "emoji": "🗺️",
+     "nome": "Mapa Detalhado",
+     "ganha": "Mapa mostra saque e entradas",
+     "paga": "Menos exploração",
+     "status": "ideia",
+     "ref": "interface",
+     "voto": ""
+    },
+    {
+     "n": 10,
+     "emoji": "🎯",
+     "nome": "Mira Firme",
+     "ganha": "Arco mais preciso",
+     "paga": "Menos flechas",
+     "status": "ideia",
+     "ref": "arco",
+     "voto": ""
+    },
+    {
+     "n": 11,
+     "emoji": "📜",
+     "nome": "Missões Secundárias Ricas",
+     "ganha": "Trabalhos dos clientes pagam mais",
+     "paga": "São mais difíceis",
+     "status": "ideia",
+     "ref": "missões",
+     "voto": ""
+    },
+    {
+     "n": 12,
+     "emoji": "🪝",
+     "nome": "Garra Livre",
+     "ganha": "Usar a garra em mais lugares",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "difícil (níveis)",
+     "voto": ""
+    },
+    {
+     "n": 13,
+     "emoji": "💡",
+     "nome": "Velas que Apagam Sozinhas",
+     "ganha": "Mais luzes apagáveis",
+     "paga": "Mais guardas para reacender",
+     "status": "ideia",
+     "ref": "níveis",
+     "voto": ""
+    },
+    {
+     "n": 14,
+     "emoji": "🐦",
+     "nome": "Pássaros Calmos",
+     "ganha": "Pássaros e cães alertam menos",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "IA",
+     "voto": ""
+    },
+    {
+     "n": 15,
+     "emoji": "🧪",
+     "nome": "Poções Fortes",
+     "ganha": "Poções curam mais",
+     "paga": "Mais caras",
+     "status": "ideia",
+     "ref": "itens",
+     "voto": ""
+    },
+    {
+     "n": 16,
+     "emoji": "🎚️",
+     "nome": "Dificuldade Sob Medida",
+     "ganha": "Escolher regras (sem matar, sem ser visto) com bônus de ouro",
+     "paga": "Mais difícil",
+     "status": "nexus",
+     "ref": "O jogo já tem dificuldade personalizada — conferir no menu",
+     "voto": ""
+    },
+    {
+     "n": 17,
+     "emoji": "⚡",
+     "nome": "Movimento Rápido",
+     "ganha": "Deslizar (Swoop) mais vezes",
+     "paga": "Faz mais barulho",
+     "status": "ideia",
+     "ref": "jogador",
+     "voto": ""
+    },
+    {
+     "n": 18,
+     "emoji": "👛",
+     "nome": "Bater Carteira Fácil",
+     "ganha": "Furtar pessoas mais fácil",
+     "paga": "Menos dinheiro por bolso",
+     "status": "ideia",
+     "ref": "regras",
+     "voto": ""
+    },
+    {
+     "n": 19,
+     "emoji": "🗝️",
+     "nome": "Cofres Fáceis",
+     "ganha": "Cofres com menos travas",
+     "paga": "Menos ouro dentro",
+     "status": "ideia",
+     "ref": "cofres",
+     "voto": ""
+    },
+    {
+     "n": 20,
+     "emoji": "📖",
+     "nome": "Documentos Marcados",
+     "ganha": "Cartas e diários marcados",
+     "paga": "Menos exploração",
+     "status": "ideia",
+     "ref": "interface",
+     "voto": ""
+    },
+    {
+     "n": 21,
+     "emoji": "🌫️",
+     "nome": "Bombas de Fumaça Fortes",
+     "ganha": "Fumaça dura mais",
+     "paga": "Mais raras",
+     "status": "ideia",
+     "ref": "itens",
+     "voto": ""
+    },
+    {
+     "n": 22,
+     "emoji": "🎵",
+     "nome": "Cidade Viva",
+     "ganha": "Mais pessoas e sons na Cidade",
+     "paga": "Mais testemunhas",
+     "status": "ideia",
+     "ref": "níveis (difícil)",
+     "voto": ""
+    },
+    {
+     "n": 23,
+     "emoji": "🔦",
+     "nome": "Visão Noturna Leve",
+     "ganha": "Imagem um pouco mais clara no escuro",
+     "paga": "Menos clima",
+     "status": "ideia",
+     "ref": "pós-processo",
+     "voto": ""
+    },
+    {
+     "n": 24,
+     "emoji": "♾️",
+     "nome": "Vida Infinita",
+     "ganha": "Não morre",
+     "paga": "Trapaça pura",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    },
+    {
+     "n": 25,
+     "emoji": "💵",
+     "nome": "Ouro no Máximo",
+     "ganha": "Dinheiro cheio na hora",
+     "paga": "Tira a graça da economia",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    }
+   ],
+   "pacote": null,
+   "leva": 3
+  },
+  {
+   "id": "p4-chiv",
+   "nome": "Chivalry: Medieval Warfare",
+   "emoji": "🛡️",
+   "cor": "#6b2a1a",
+   "tid": "",
+   "resumo": "Batalhas medievais em primeira pessoa (é focado no online). Você deu ★ e ♥. Aqui os mods são para jogar contra bots / offline.",
+   "dados": "Unreal Engine 3: armas e classes em pacotes .upk e .ini cozidos.",
+   "plat": "ps4",
+   "mods": [
+    {
+     "n": 1,
+     "emoji": "🤖",
+     "nome": "Bots Mais Espertos",
+     "ganha": "Bots bloqueiam e desviam melhor",
+     "paga": "Mais difícil",
+     "status": "ideia",
+     "ref": "IA de bots",
+     "voto": ""
+    },
+    {
+     "n": 2,
+     "emoji": "🤖",
+     "nome": "Mais Bots",
+     "ganha": "Batalhas offline com mais bots",
+     "paga": "O PS4 pode engasgar",
+     "status": "ideia",
+     "ref": "regras do modo offline",
+     "voto": ""
+    },
+    {
+     "n": 3,
+     "emoji": "⚔️",
+     "nome": "Armas Mais Pesadas",
+     "ganha": "Golpes mais fortes",
+     "paga": "Mais lentos",
+     "status": "ideia",
+     "ref": "armas",
+     "voto": ""
+    },
+    {
+     "n": 4,
+     "emoji": "🛡️",
+     "nome": "Bloqueio Firme",
+     "ganha": "Escudo aguenta mais",
+     "paga": "Gasta mais fôlego",
+     "status": "ideia",
+     "ref": "escudos",
+     "voto": ""
+    },
+    {
+     "n": 5,
+     "emoji": "🏃",
+     "nome": "Fôlego Maior",
+     "ganha": "Mais resistência para correr e golpear",
+     "paga": "Inimigos também",
+     "status": "ideia",
+     "ref": "stamina",
+     "voto": ""
+    },
+    {
+     "n": 6,
+     "emoji": "🏹",
+     "nome": "Arqueiros Precisos",
+     "ganha": "Flechas voam mais reto",
+     "paga": "Menos flechas",
+     "status": "ideia",
+     "ref": "arcos",
+     "voto": ""
+    },
+    {
+     "n": 7,
+     "emoji": "🩸",
+     "nome": "Sangue Realista",
+     "ganha": "Golpe na cabeça mata mais fácil",
+     "paga": "Para você também",
+     "status": "ideia",
+     "ref": "dano por região",
+     "voto": ""
+    },
+    {
+     "n": 8,
+     "emoji": "🔥",
+     "nome": "Catapultas Fortes",
+     "ganha": "Armas de cerco com mais dano",
+     "paga": "Recarga maior",
+     "status": "ideia",
+     "ref": "cerco",
+     "voto": ""
+    },
+    {
+     "n": 9,
+     "emoji": "🐴",
+     "nome": "Cavalos",
+     "ganha": "Montaria em mapas grandes",
+     "paga": "Muito difícil",
+     "status": "ideia",
+     "ref": "difícil (não existe no jogo)",
+     "voto": ""
+    },
+    {
+     "n": 10,
+     "emoji": "⏱️",
+     "nome": "Partidas Mais Longas",
+     "ganha": "Mais tempo nos objetivos",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "regras",
+     "voto": ""
+    },
+    {
+     "n": 11,
+     "emoji": "📈",
+     "nome": "Progressão Rápida",
+     "ganha": "Armas liberam 2x mais rápido",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "XP de armas",
+     "voto": ""
+    },
+    {
+     "n": 12,
+     "emoji": "🎯",
+     "nome": "Arremessar Armas",
+     "ganha": "Arremessos mais fortes",
+     "paga": "Fica sem arma",
+     "status": "ideia",
+     "ref": "armas",
+     "voto": ""
+    },
+    {
+     "n": 13,
+     "emoji": "🗡️",
+     "nome": "Golpe Rápido",
+     "ganha": "Ataques rápidos 10% mais rápidos",
+     "paga": "Causam menos dano",
+     "status": "ideia",
+     "ref": "armas",
+     "voto": ""
+    },
+    {
+     "n": 14,
+     "emoji": "🧱",
+     "nome": "Mapas de Cerco",
+     "ganha": "Objetivos de cerco com mais etapas",
+     "paga": "Mais longos",
+     "status": "ideia",
+     "ref": "mapas",
+     "voto": ""
+    },
+    {
+     "n": 15,
+     "emoji": "🎨",
+     "nome": "Brasões Liberados",
+     "ganha": "Todas as cores e brasões",
+     "paga": "Nada",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    },
+    {
+     "n": 16,
+     "emoji": "🔓",
+     "nome": "Armas Liberadas",
+     "ganha": "Todas as armas desde o começo",
+     "paga": "Trapaça pura",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    },
+    {
+     "n": 17,
+     "emoji": "🩹",
+     "nome": "Cura no Campo",
+     "ganha": "Regenerar vida devagar",
+     "paga": "Menos dano dado",
+     "status": "ideia",
+     "ref": "regras",
+     "voto": ""
+    },
+    {
+     "n": 18,
+     "emoji": "👑",
+     "nome": "Rei e Corte",
+     "ganha": "Modo com um rei para proteger",
+     "paga": "Difícil",
+     "status": "ideia",
+     "ref": "regras (difícil)",
+     "voto": ""
+    },
+    {
+     "n": 19,
+     "emoji": "🎚️",
+     "nome": "Dano Sob Medida",
+     "ganha": "Ajustar o dano global dos golpes",
+     "paga": "Mais menus",
+     "status": "ideia",
+     "ref": "regras",
+     "voto": ""
+    },
+    {
+     "n": 20,
+     "emoji": "🔊",
+     "nome": "Gritos de Batalha",
+     "ganha": "Mais falas e gritos",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "áudio",
+     "voto": ""
+    },
+    {
+     "n": 21,
+     "emoji": "🌫️",
+     "nome": "Neblina",
+     "ganha": "Mapas com neblina e noite",
+     "paga": "Vê menos",
+     "status": "ideia",
+     "ref": "iluminação",
+     "voto": ""
+    },
+    {
+     "n": 22,
+     "emoji": "🧑‍🤝‍🧑",
+     "nome": "Time Equilibrado",
+     "ganha": "Bots escolhem classes variadas",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "IA",
+     "voto": ""
+    },
+    {
+     "n": 23,
+     "emoji": "🛡️",
+     "nome": "Classe Nova",
+     "ganha": "Mistura de cavaleiro e arqueiro",
+     "paga": "Mais fraca em cada uma",
+     "status": "ideia",
+     "ref": "classes (difícil)",
+     "voto": ""
+    },
+    {
+     "n": 24,
+     "emoji": "♾️",
+     "nome": "Vida Infinita",
+     "ganha": "Não morre",
+     "paga": "Trapaça pura",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    },
+    {
+     "n": 25,
+     "emoji": "💵",
+     "nome": "Dinheiro no Máximo",
+     "ganha": "Dinheiro cheio na hora",
+     "paga": "Tira a graça da economia",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    }
+   ],
+   "pacote": null,
+   "leva": 3
+  },
+  {
+   "id": "p4-arkham",
+   "nome": "Batman: Arkham City (Return to Arkham)",
+   "emoji": "🦇",
+   "cor": "#1f2a3a",
+   "tid": "",
+   "resumo": "Batman preso numa cidade-prisão, com combate em fluxo e muitos vilões. Você deu ★ e ♥ (e também em Arkham Asylum e na coleção).",
+   "dados": "Unreal Engine (remaster do Return to Arkham): tabelas de melhorias, combate e Charadas em pacotes .upk.",
+   "plat": "ps4",
+   "mods": [
+    {
+     "n": 1,
+     "emoji": "🥊",
+     "nome": "Combo Rápido",
+     "ganha": "Multiplicador de combo sobe mais rápido",
+     "paga": "Inimigos atacam mais junto",
+     "status": "ideia",
+     "ref": "combate",
+     "voto": ""
+    },
+    {
+     "n": 2,
+     "emoji": "🛡️",
+     "nome": "Armadura Forte",
+     "ganha": "Melhorias de armadura +25%",
+     "paga": "Custam mais XP",
+     "status": "ideia",
+     "ref": "melhorias",
+     "voto": ""
+    },
+    {
+     "n": 3,
+     "emoji": "🦇",
+     "nome": "Batarangues Fartos",
+     "ganha": "Mais batarangues",
+     "paga": "Mais lentos para recarregar",
+     "status": "ideia",
+     "ref": "gadgets",
+     "voto": ""
+    },
+    {
+     "n": 4,
+     "emoji": "🧩",
+     "nome": "Charadas Marcadas",
+     "ganha": "Troféus do Charada no mapa",
+     "paga": "Menos exploração",
+     "status": "ideia",
+     "ref": "interface",
+     "voto": ""
+    },
+    {
+     "n": 5,
+     "emoji": "🌃",
+     "nome": "Planar Longe",
+     "ganha": "Planar mais longe e mais rápido",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "movimento",
+     "voto": ""
+    },
+    {
+     "n": 6,
+     "emoji": "📈",
+     "nome": "XP Generosa",
+     "ganha": "XP +50%",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "XP",
+     "voto": ""
+    },
+    {
+     "n": 7,
+     "emoji": "🔦",
+     "nome": "Modo Detetive Leve",
+     "ganha": "Modo detetive mostra menos (mais real)",
+     "paga": "Mais difícil achar pistas",
+     "status": "ideia",
+     "ref": "pós-processo",
+     "voto": ""
+    },
+    {
+     "n": 8,
+     "emoji": "👊",
+     "nome": "Contra-Ataque Fácil",
+     "ganha": "Janela de contra-ataque maior",
+     "paga": "Menos dano no contra",
+     "status": "ideia",
+     "ref": "combate",
+     "voto": ""
+    },
+    {
+     "n": 9,
+     "emoji": "🐱",
+     "nome": "Mulher-Gato Forte",
+     "ganha": "Fases da Mulher-Gato com mais vida",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "personagem",
+     "voto": ""
+    },
+    {
+     "n": 10,
+     "emoji": "🎭",
+     "nome": "Vilões Mais Duros",
+     "ganha": "Chefes com +25% de vida",
+     "paga": "Dão mais XP",
+     "status": "ideia",
+     "ref": "chefes",
+     "voto": ""
+    },
+    {
+     "n": 11,
+     "emoji": "🔊",
+     "nome": "Rádio Policial",
+     "ganha": "Mais conversas de bandidos",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "áudio",
+     "voto": ""
+    },
+    {
+     "n": 12,
+     "emoji": "🗺️",
+     "nome": "Mapa Completo",
+     "ganha": "Missões secundárias marcadas",
+     "paga": "Menos descoberta",
+     "status": "ideia",
+     "ref": "interface",
+     "voto": ""
+    },
+    {
+     "n": 13,
+     "emoji": "⚡",
+     "nome": "Gadgets Rápidos",
+     "ganha": "Gadgets no combate mais rápidos",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "gadgets",
+     "voto": ""
+    },
+    {
+     "n": 14,
+     "emoji": "🥷",
+     "nome": "Furtividade Esperta",
+     "ganha": "Inimigos armados demoram mais para notar",
+     "paga": "Mais armados",
+     "status": "ideia",
+     "ref": "IA",
+     "voto": ""
+    },
+    {
+     "n": 15,
+     "emoji": "🎚️",
+     "nome": "Novo Jogo + Leve",
+     "ganha": "Novo Jogo+ sem tirar o aviso de contra-ataque",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "dificuldade",
+     "voto": ""
+    },
+    {
+     "n": 16,
+     "emoji": "🦹",
+     "nome": "Roupas Liberadas",
+     "ganha": "Todas as roupas do Batman",
+     "paga": "Nada",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats ou save pronto",
+     "voto": ""
+    },
+    {
+     "n": 17,
+     "emoji": "🏆",
+     "nome": "Desafios Liberados",
+     "ganha": "Mapas de desafio liberados",
+     "paga": "Nada",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats ou save pronto",
+     "voto": ""
+    },
+    {
+     "n": 18,
+     "emoji": "🩹",
+     "nome": "Regeneração",
+     "ganha": "Vida volta devagar fora do combate",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "stats",
+     "voto": ""
+    },
+    {
+     "n": 19,
+     "emoji": "🧪",
+     "nome": "Gelo Forte",
+     "ganha": "Granadas de gelo duram mais",
+     "paga": "Mais raras",
+     "status": "ideia",
+     "ref": "gadgets",
+     "voto": ""
+    },
+    {
+     "n": 20,
+     "emoji": "🎯",
+     "nome": "Mira de Batarangue",
+     "ganha": "Mira mais rápida",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "gadgets",
+     "voto": ""
+    },
+    {
+     "n": 21,
+     "emoji": "🚁",
+     "nome": "Cidade Mais Viva",
+     "ganha": "Mais bandidos nas ruas",
+     "paga": "Mais lutas",
+     "status": "ideia",
+     "ref": "difícil",
+     "voto": ""
+    },
+    {
+     "n": 22,
+     "emoji": "🔁",
+     "nome": "Arkham Asylum Junto",
+     "ganha": "As mesmas ideias valem para o Asylum da coleção",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "Asylum: tabelas parecidas",
+     "voto": ""
+    },
+    {
+     "n": 23,
+     "emoji": "🌧️",
+     "nome": "Chuva Forte",
+     "ganha": "Mais clima de noite",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "pós-processo",
+     "voto": ""
+    },
+    {
+     "n": 24,
+     "emoji": "♾️",
+     "nome": "Vida Infinita",
+     "ganha": "Não morre",
+     "paga": "Trapaça pura",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    },
+    {
+     "n": 25,
+     "emoji": "💵",
+     "nome": "XP no Máximo",
+     "ganha": "Dinheiro cheio na hora",
+     "paga": "Tira a graça da economia",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    }
+   ],
+   "pacote": null,
+   "leva": 3
+  },
+  {
+   "id": "p4-prison",
+   "nome": "Prison Architect",
+   "emoji": "🏢",
+   "cor": "#5a5a5a",
+   "tid": "",
+   "resumo": "Construa e administre uma prisão: rotinas, motins, fugas e reabilitação. Você deu ★ e ♥.",
+   "dados": "Arquivos de texto (materials.txt, research.txt, needs.txt) — no PC a oficina de mods mexe exatamente neles.",
+   "plat": "ps4",
+   "mods": [
+    {
+     "n": 1,
+     "emoji": "💰",
+     "nome": "Verba do Governo",
+     "ganha": "Subsídio por preso +30%",
+     "paga": "Inspeções mais exigentes",
+     "status": "ideia",
+     "ref": "economia (texto)",
+     "voto": ""
+    },
+    {
+     "n": 2,
+     "emoji": "🔬",
+     "nome": "Pesquisa Rápida",
+     "ganha": "Burocracia pesquisa 2x mais rápido",
+     "paga": "Pesquisas custam mais",
+     "status": "ideia",
+     "ref": "research.txt",
+     "voto": ""
+    },
+    {
+     "n": 3,
+     "emoji": "😠",
+     "nome": "Presos Calmos",
+     "ganha": "Necessidades sobem mais devagar",
+     "paga": "Menos dinheiro por preso",
+     "status": "ideia",
+     "ref": "needs.txt",
+     "voto": ""
+    },
+    {
+     "n": 4,
+     "emoji": "🍲",
+     "nome": "Cozinha Eficiente",
+     "ganha": "Cozinheiros fazem mais comida",
+     "paga": "Comida custa mais",
+     "status": "ideia",
+     "ref": "materials.txt",
+     "voto": ""
+    },
+    {
+     "n": 5,
+     "emoji": "🚔",
+     "nome": "Guardas Fortes",
+     "ganha": "Guardas com mais vida",
+     "paga": "Salário maior",
+     "status": "ideia",
+     "ref": "materials.txt",
+     "voto": ""
+    },
+    {
+     "n": 6,
+     "emoji": "🏗️",
+     "nome": "Construção Rápida",
+     "ganha": "Trabalhadores constroem mais rápido",
+     "paga": "Mais caros",
+     "status": "ideia",
+     "ref": "materials.txt",
+     "voto": ""
+    },
+    {
+     "n": 7,
+     "emoji": "🎓",
+     "nome": "Reabilitação Forte",
+     "ganha": "Programas reduzem mais a reincidência",
+     "paga": "Custam mais",
+     "status": "ideia",
+     "ref": "programas",
+     "voto": ""
+    },
+    {
+     "n": 8,
+     "emoji": "🔑",
+     "nome": "Fugas Difíceis",
+     "ganha": "Túneis demoram mais",
+     "paga": "Mais contrabando",
+     "status": "ideia",
+     "ref": "regras",
+     "voto": ""
+    },
+    {
+     "n": 9,
+     "emoji": "📦",
+     "nome": "Contrabando Raro",
+     "ganha": "Menos contrabando entra",
+     "paga": "Mais revistas necessárias",
+     "status": "ideia",
+     "ref": "regras",
+     "voto": ""
+    },
+    {
+     "n": 10,
+     "emoji": "🐕",
+     "nome": "Cães Farejadores",
+     "ganha": "Cães acham mais",
+     "paga": "Mais caros",
+     "status": "ideia",
+     "ref": "materials.txt",
+     "voto": ""
+    },
+    {
+     "n": 11,
+     "emoji": "🏭",
+     "nome": "Oficinas Lucrativas",
+     "ganha": "Oficinas dos presos rendem mais",
+     "paga": "Mais acidentes",
+     "status": "ideia",
+     "ref": "materials.txt",
+     "voto": ""
+    },
+    {
+     "n": 12,
+     "emoji": "📏",
+     "nome": "Mapa Maior",
+     "ganha": "Terreno maior para construir",
+     "paga": "O PS4 pode engasgar",
+     "status": "ideia",
+     "ref": "mapa (difícil)",
+     "voto": ""
+    },
+    {
+     "n": 13,
+     "emoji": "🧹",
+     "nome": "Limpeza Automática",
+     "ganha": "Faxineiros mais rápidos",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "materials.txt",
+     "voto": ""
+    },
+    {
+     "n": 14,
+     "emoji": "🚑",
+     "nome": "Enfermaria Boa",
+     "ganha": "Médicos curam mais rápido",
+     "paga": "Mais caros",
+     "status": "ideia",
+     "ref": "materials.txt",
+     "voto": ""
+    },
+    {
+     "n": 15,
+     "emoji": "🔥",
+     "nome": "Motins Raros",
+     "ganha": "Motins mais raros",
+     "paga": "Quando vêm, são piores",
+     "status": "ideia",
+     "ref": "regras",
+     "voto": ""
+    },
+    {
+     "n": 16,
+     "emoji": "🏛️",
+     "nome": "Objetivos Ricos",
+     "ganha": "Grants (objetivos) pagam mais",
+     "paga": "São mais exigentes",
+     "status": "ideia",
+     "ref": "grants",
+     "voto": ""
+    },
+    {
+     "n": 17,
+     "emoji": "👮",
+     "nome": "Nova Função",
+     "ganha": "Guarda armado mais barato",
+     "paga": "Presos ficam tensos",
+     "status": "ideia",
+     "ref": "materials.txt",
+     "voto": ""
+    },
+    {
+     "n": 18,
+     "emoji": "🌳",
+     "nome": "Pátio Bonito",
+     "ganha": "Mais objetos de decoração",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "materials.txt",
+     "voto": ""
+    },
+    {
+     "n": 19,
+     "emoji": "⏱️",
+     "nome": "Rotina Flexível",
+     "ganha": "Mudar a rotina sem penalidade",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "regras",
+     "voto": ""
+    },
+    {
+     "n": 20,
+     "emoji": "🧠",
+     "nome": "Presos Perigosos Marcados",
+     "ganha": "Mostra os perigosos com mais destaque",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "interface",
+     "voto": ""
+    },
+    {
+     "n": 21,
+     "emoji": "🎚️",
+     "nome": "Modo Escape",
+     "ganha": "Jogar como preso tentando fugir (existe no jogo)",
+     "paga": "Mais difícil",
+     "status": "nexus",
+     "ref": "O jogo tem o modo Escape — conferir na versão PS4",
+     "voto": ""
+    },
+    {
+     "n": 22,
+     "emoji": "🎨",
+     "nome": "Itens da Oficina (PC)",
+     "ganha": "Itens novos que a comunidade fez",
+     "paga": "Trazer depende de ser só texto/imagem",
+     "status": "nexus",
+     "ref": "Steam Workshop (PC): mods de texto (materials.txt) — dá para trazer os simples",
+     "voto": ""
+    },
+    {
+     "n": 23,
+     "emoji": "🔓",
+     "nome": "Pesquisa Completa",
+     "ganha": "Tudo pesquisado",
+     "paga": "Trapaça pura",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    },
+    {
+     "n": 24,
+     "emoji": "♾️",
+     "nome": "Vida Infinita",
+     "ganha": "Não morre",
+     "paga": "Trapaça pura",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    },
+    {
+     "n": 25,
+     "emoji": "💵",
+     "nome": "Dinheiro no Máximo",
+     "ganha": "Dinheiro cheio na hora",
+     "paga": "Tira a graça da economia",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    }
+   ],
+   "pacote": null,
+   "leva": 3
+  },
+  {
+   "id": "p4-sleeping",
+   "nome": "Sleeping Dogs: Definitive Edition",
+   "emoji": "🐉",
+   "cor": "#8a1f1f",
+   "tid": "",
+   "resumo": "Policial infiltrado nas Tríades de Hong Kong: luta, carros e karaokê. Você deu ★ e ♥.",
+   "dados": "Motor da United Front: arquivos .big/.bin com tabelas de lutas, carros e itens.",
+   "plat": "ps4",
+   "mods": [
+    {
+     "n": 1,
+     "emoji": "🥋",
+     "nome": "Kung Fu Forte",
+     "ganha": "Golpes +20% de dano",
+     "paga": "Inimigos em grupos maiores",
+     "status": "ideia",
+     "ref": "combate",
+     "voto": ""
+    },
+    {
+     "n": 2,
+     "emoji": "🍜",
+     "nome": "Comida com Bônus",
+     "ganha": "Bônus de comida duram o dobro",
+     "paga": "Comida mais cara",
+     "status": "ideia",
+     "ref": "itens",
+     "voto": ""
+    },
+    {
+     "n": 3,
+     "emoji": "🚗",
+     "nome": "Carros Rápidos",
+     "ganha": "Carros 15% mais rápidos",
+     "paga": "Mais difíceis de controlar",
+     "status": "ideia",
+     "ref": "veículos",
+     "voto": ""
+    },
+    {
+     "n": 4,
+     "emoji": "👮",
+     "nome": "Policial e Tríade",
+     "ganha": "XP de policial e de tríade +50%",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "XP",
+     "voto": ""
+    },
+    {
+     "n": 5,
+     "emoji": "💰",
+     "nome": "Hong Kong Rica",
+     "ganha": "Mais dinheiro nas missões",
+     "paga": "Roupas e carros mais caros",
+     "status": "ideia",
+     "ref": "economia",
+     "voto": ""
+    },
+    {
+     "n": 6,
+     "emoji": "🗿",
+     "nome": "Estátuas Marcadas",
+     "ganha": "Estátuas de jade no mapa",
+     "paga": "Menos exploração",
+     "status": "ideia",
+     "ref": "colecionáveis",
+     "voto": ""
+    },
+    {
+     "n": 7,
+     "emoji": "🔫",
+     "nome": "Mira Firme",
+     "ganha": "Tiroteios com mais câmera lenta",
+     "paga": "Menos munição",
+     "status": "ideia",
+     "ref": "armas",
+     "voto": ""
+    },
+    {
+     "n": 8,
+     "emoji": "🛡️",
+     "nome": "Wei Resistente",
+     "ganha": "Mais vida",
+     "paga": "Menos itens de cura",
+     "status": "ideia",
+     "ref": "stats",
+     "voto": ""
+    },
+    {
+     "n": 9,
+     "emoji": "🎤",
+     "nome": "Karaokê Fácil",
+     "ganha": "Karaokê com mais folga",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "minigame",
+     "voto": ""
+    },
+    {
+     "n": 10,
+     "emoji": "💞",
+     "nome": "Namoros Mais Longos",
+     "ganha": "Mais encontros com cada namorada",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "scripts (difícil)",
+     "voto": ""
+    },
+    {
+     "n": 11,
+     "emoji": "🚓",
+     "nome": "Polícia Calma",
+     "ganha": "Perseguições acabam mais rápido",
+     "paga": "Menos XP de polícia",
+     "status": "ideia",
+     "ref": "perseguição",
+     "voto": ""
+    },
+    {
+     "n": 12,
+     "emoji": "👕",
+     "nome": "Roupas com Bônus",
+     "ganha": "Roupas dão bônus maiores",
+     "paga": "Mais caras",
+     "status": "ideia",
+     "ref": "roupas",
+     "voto": ""
+    },
+    {
+     "n": 13,
+     "emoji": "🐓",
+     "nome": "Rinha de Galo Justa",
+     "ganha": "Apostas com chances melhores",
+     "paga": "Prêmio menor",
+     "status": "ideia",
+     "ref": "minigame",
+     "voto": ""
+    },
+    {
+     "n": 14,
+     "emoji": "🏎️",
+     "nome": "Corridas Ricas",
+     "ganha": "Corridas pagam mais",
+     "paga": "Adversários mais rápidos",
+     "status": "ideia",
+     "ref": "corridas",
+     "voto": ""
+    },
+    {
+     "n": 15,
+     "emoji": "🧱",
+     "nome": "Ambiente Letal",
+     "ganha": "Golpes de ambiente mais fortes",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "combate",
+     "voto": ""
+    },
+    {
+     "n": 16,
+     "emoji": "🔓",
+     "nome": "Roupas e Carros",
+     "ganha": "Tudo liberado",
+     "paga": "Trapaça pura",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    },
+    {
+     "n": 17,
+     "emoji": "🗺️",
+     "nome": "Missões Marcadas",
+     "ganha": "Favores e casos no mapa",
+     "paga": "Menos descoberta",
+     "status": "ideia",
+     "ref": "interface",
+     "voto": ""
+    },
+    {
+     "n": 18,
+     "emoji": "⛵",
+     "nome": "Barcos Rápidos",
+     "ganha": "Barcos mais rápidos",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "veículos",
+     "voto": ""
+    },
+    {
+     "n": 19,
+     "emoji": "🩹",
+     "nome": "Regeneração",
+     "ganha": "Vida volta devagar",
+     "paga": "Menos dano",
+     "status": "ideia",
+     "ref": "stats",
+     "voto": ""
+    },
+    {
+     "n": 20,
+     "emoji": "🔊",
+     "nome": "Rádio Maior",
+     "ganha": "Mais músicas",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "áudio",
+     "voto": ""
+    },
+    {
+     "n": 21,
+     "emoji": "🎚️",
+     "nome": "Contra-Ataque Fácil",
+     "ganha": "Janela maior para contra-atacar",
+     "paga": "Menos dano",
+     "status": "ideia",
+     "ref": "combate",
+     "voto": ""
+    },
+    {
+     "n": 22,
+     "emoji": "🌧️",
+     "nome": "Noite Chuvosa",
+     "ganha": "Mais noites de chuva",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "clima",
+     "voto": ""
+    },
+    {
+     "n": 23,
+     "emoji": "🧧",
+     "nome": "Envelopes Vermelhos",
+     "ganha": "Mais dinheiro nos envelopes",
+     "paga": "Mais raros",
+     "status": "ideia",
+     "ref": "colecionáveis",
+     "voto": ""
+    },
+    {
+     "n": 24,
+     "emoji": "♾️",
+     "nome": "Vida Infinita",
+     "ganha": "Não morre",
+     "paga": "Trapaça pura",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    },
+    {
+     "n": 25,
+     "emoji": "💵",
+     "nome": "Dinheiro no Máximo",
+     "ganha": "Dinheiro cheio na hora",
+     "paga": "Tira a graça da economia",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    }
+   ],
+   "pacote": null,
+   "leva": 3
+  },
+  {
+   "id": "p4-prototype",
+   "nome": "Prototype (Biohazard Bundle)",
+   "emoji": "🧬",
+   "cor": "#6b1f1f",
+   "tid": "",
+   "resumo": "Alex Mercer, o vírus que muda de forma em Manhattan. Mundo aberto de destruição. Você deu ★ e ♥.",
+   "dados": "Motor da Radical: arquivos de dados com poderes, inimigos e evolução (o pacote traz Prototype 1 e 2).",
+   "plat": "ps4",
+   "mods": [
+    {
+     "n": 1,
+     "emoji": "🧬",
+     "nome": "Evolução Barata",
+     "ganha": "Poderes custam 30% menos",
+     "paga": "Inimigos evoluem mais rápido",
+     "status": "ideia",
+     "ref": "evolução",
+     "voto": ""
+    },
+    {
+     "n": 2,
+     "emoji": "💪",
+     "nome": "Força Bruta",
+     "ganha": "Golpes +25% de dano",
+     "paga": "Mais militares",
+     "status": "ideia",
+     "ref": "combate",
+     "voto": ""
+    },
+    {
+     "n": 3,
+     "emoji": "🏃",
+     "nome": "Corrida Livre",
+     "ganha": "Correr e planar mais rápido",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "movimento",
+     "voto": ""
+    },
+    {
+     "n": 4,
+     "emoji": "🛡️",
+     "nome": "Armadura Biológica",
+     "ganha": "Armadura mais forte",
+     "paga": "Gasta mais massa",
+     "status": "ideia",
+     "ref": "poderes",
+     "voto": ""
+    },
+    {
+     "n": 5,
+     "emoji": "🩸",
+     "nome": "Consumir Cura Mais",
+     "ganha": "Absorver pessoas cura mais",
+     "paga": "Mais alerta militar",
+     "status": "ideia",
+     "ref": "regras",
+     "voto": ""
+    },
+    {
+     "n": 6,
+     "emoji": "🚁",
+     "nome": "Helicópteros Fáceis",
+     "ganha": "Sequestrar helicópteros mais fácil",
+     "paga": "Mais helicópteros",
+     "status": "ideia",
+     "ref": "veículos",
+     "voto": ""
+    },
+    {
+     "n": 7,
+     "emoji": "🎯",
+     "nome": "Alerta Lento",
+     "ganha": "Militares demoram a te achar",
+     "paga": "Mais patrulhas",
+     "status": "ideia",
+     "ref": "alerta",
+     "voto": ""
+    },
+    {
+     "n": 8,
+     "emoji": "👹",
+     "nome": "Infectados Fortes",
+     "ganha": "Infectados maiores",
+     "paga": "Dão mais massa",
+     "status": "ideia",
+     "ref": "inimigos",
+     "voto": ""
+    },
+    {
+     "n": 9,
+     "emoji": "🌆",
+     "nome": "Cidade Viva",
+     "ganha": "Mais pessoas nas ruas",
+     "paga": "O PS4 pode engasgar",
+     "status": "ideia",
+     "ref": "população",
+     "voto": ""
+    },
+    {
+     "n": 10,
+     "emoji": "⚡",
+     "nome": "Devastador Rápido",
+     "ganha": "Ataques devastadores carregam mais rápido",
+     "paga": "Menos dano",
+     "status": "ideia",
+     "ref": "poderes",
+     "voto": ""
+    },
+    {
+     "n": 11,
+     "emoji": "🗺️",
+     "nome": "Teias de Intriga Marcadas",
+     "ganha": "Alvos da Rede de Intriga no mapa",
+     "paga": "Menos exploração",
+     "status": "ideia",
+     "ref": "interface",
+     "voto": ""
+    },
+    {
+     "n": 12,
+     "emoji": "🔫",
+     "nome": "Armas Militares",
+     "ganha": "Armas roubadas com mais munição",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "armas",
+     "voto": ""
+    },
+    {
+     "n": 13,
+     "emoji": "🧪",
+     "nome": "Disfarce Longo",
+     "ganha": "Disfarce dura mais",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "regras",
+     "voto": ""
+    },
+    {
+     "n": 14,
+     "emoji": "🎚️",
+     "nome": "Desafios Fáceis",
+     "ganha": "Eventos com mais tempo",
+     "paga": "Menos recompensa",
+     "status": "ideia",
+     "ref": "eventos",
+     "voto": ""
+    },
+    {
+     "n": 15,
+     "emoji": "🔁",
+     "nome": "Prototype 2 Junto",
+     "ganha": "As mesmas ideias valem para o 2",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "Prototype 2: tabelas parecidas",
+     "voto": ""
+    },
+    {
+     "n": 16,
+     "emoji": "📈",
+     "nome": "Evolução no Máximo",
+     "ganha": "Todos os poderes",
+     "paga": "Trapaça pura",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    },
+    {
+     "n": 17,
+     "emoji": "🧟",
+     "nome": "Hordas Maiores",
+     "ganha": "Mais infectados nas zonas",
+     "paga": "Mais perigo",
+     "status": "ideia",
+     "ref": "difícil",
+     "voto": ""
+    },
+    {
+     "n": 18,
+     "emoji": "🏙️",
+     "nome": "Bases Fracas",
+     "ganha": "Bases militares mais fáceis",
+     "paga": "Menos recompensa",
+     "status": "ideia",
+     "ref": "bases",
+     "voto": ""
+    },
+    {
+     "n": 19,
+     "emoji": "🦾",
+     "nome": "Lâmina Longa",
+     "ganha": "Lâmina com mais alcance",
+     "paga": "Mais lenta",
+     "status": "ideia",
+     "ref": "poderes",
+     "voto": ""
+    },
+    {
+     "n": 20,
+     "emoji": "🌀",
+     "nome": "Escudo Rápido",
+     "ganha": "Escudo sobe mais rápido",
+     "paga": "Menos resistente",
+     "status": "ideia",
+     "ref": "poderes",
+     "voto": ""
+    },
+    {
+     "n": 21,
+     "emoji": "🔊",
+     "nome": "Sons de Batalha",
+     "ganha": "Mais rádio militar",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "áudio",
+     "voto": ""
+    },
+    {
+     "n": 22,
+     "emoji": "🚗",
+     "nome": "Tanques Fortes",
+     "ganha": "Tanques sequestrados mais resistentes",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "veículos",
+     "voto": ""
+    },
+    {
+     "n": 23,
+     "emoji": "🎭",
+     "nome": "Modo Caos",
+     "ganha": "Mais destruição pela cidade",
+     "paga": "Mais alerta",
+     "status": "ideia",
+     "ref": "difícil",
+     "voto": ""
+    },
+    {
+     "n": 24,
+     "emoji": "♾️",
+     "nome": "Vida Infinita",
+     "ganha": "Não morre",
+     "paga": "Trapaça pura",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    },
+    {
+     "n": 25,
+     "emoji": "💵",
+     "nome": "Massa no Máximo",
+     "ganha": "Dinheiro cheio na hora",
+     "paga": "Tira a graça da economia",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    }
+   ],
+   "pacote": null,
+   "leva": 3
+  },
+  {
+   "id": "p4-deadpool",
+   "nome": "Deadpool",
+   "emoji": "💀",
+   "cor": "#b31414",
+   "tid": "",
+   "resumo": "O jogo do Deadpool (saiu da loja do PS4): piadas, porrada e quarta parede. Você deu ★ e ♥ e AMOU.",
+   "dados": "Unreal Engine 3: tabelas de armas, combos e melhorias em pacotes .upk.",
+   "plat": "ps4",
+   "mods": [
+    {
+     "n": 1,
+     "emoji": "💥",
+     "nome": "Combos Maiores",
+     "ganha": "Combos sobem mais rápido",
+     "paga": "Inimigos atacam mais junto",
+     "status": "ideia",
+     "ref": "combate",
+     "voto": ""
+    },
+    {
+     "n": 2,
+     "emoji": "🔫",
+     "nome": "Munição Farta",
+     "ganha": "Mais munição",
+     "paga": "Armas mais fracas",
+     "status": "ideia",
+     "ref": "armas",
+     "voto": ""
+    },
+    {
+     "n": 3,
+     "emoji": "🍔",
+     "nome": "Pontos DP Generosos",
+     "ganha": "Pontos DP (melhorias) +50%",
+     "paga": "Melhorias mais caras no fim",
+     "status": "ideia",
+     "ref": "economia",
+     "voto": ""
+    },
+    {
+     "n": 4,
+     "emoji": "⚔️",
+     "nome": "Katanas Afiadas",
+     "ganha": "Katanas +20% de dano",
+     "paga": "Mais lentas",
+     "status": "ideia",
+     "ref": "armas",
+     "voto": ""
+    },
+    {
+     "n": 5,
+     "emoji": "🌀",
+     "nome": "Teleporte Livre",
+     "ganha": "Teleporte recarrega mais rápido",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "poderes",
+     "voto": ""
+    },
+    {
+     "n": 6,
+     "emoji": "🛡️",
+     "nome": "Regeneração Absurda",
+     "ganha": "Deadpool se cura mais rápido",
+     "paga": "Inimigos mais fortes",
+     "status": "ideia",
+     "ref": "stats",
+     "voto": ""
+    },
+    {
+     "n": 7,
+     "emoji": "😂",
+     "nome": "Mais Piadas",
+     "ganha": "Mais falas do Deadpool em combate",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "áudio (difícil)",
+     "voto": ""
+    },
+    {
+     "n": 8,
+     "emoji": "🎯",
+     "nome": "Mira Assistida",
+     "ganha": "Mira trava mais fácil",
+     "paga": "Menos desafio",
+     "status": "ideia",
+     "ref": "mira",
+     "voto": ""
+    },
+    {
+     "n": 9,
+     "emoji": "💣",
+     "nome": "Granadas Fortes",
+     "ganha": "Explosões maiores",
+     "paga": "Mais raras",
+     "status": "ideia",
+     "ref": "armas",
+     "voto": ""
+    },
+    {
+     "n": 10,
+     "emoji": "🦸",
+     "nome": "Mutantes Fortes",
+     "ganha": "Chefes X-Men mais fortes",
+     "paga": "Dão mais DP",
+     "status": "ideia",
+     "ref": "chefes",
+     "voto": ""
+    },
+    {
+     "n": 11,
+     "emoji": "🏃",
+     "nome": "Movimento Rápido",
+     "ganha": "Andar 15% mais rápido",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "jogador",
+     "voto": ""
+    },
+    {
+     "n": 12,
+     "emoji": "🎚️",
+     "nome": "Modo Desafio Fácil",
+     "ganha": "Desafios com mais tempo",
+     "paga": "Menos pontuação",
+     "status": "ideia",
+     "ref": "desafios",
+     "voto": ""
+    },
+    {
+     "n": 13,
+     "emoji": "🔓",
+     "nome": "Roupas Liberadas",
+     "ganha": "Todas as roupas",
+     "paga": "Nada",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats ou save pronto",
+     "voto": ""
+    },
+    {
+     "n": 14,
+     "emoji": "🔓",
+     "nome": "Armas Liberadas",
+     "ganha": "Todas as armas",
+     "paga": "Trapaça pura",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    },
+    {
+     "n": 15,
+     "emoji": "🧠",
+     "nome": "Contra-Ataque Fácil",
+     "ganha": "Janela maior",
+     "paga": "Menos dano",
+     "status": "ideia",
+     "ref": "combate",
+     "voto": ""
+    },
+    {
+     "n": 16,
+     "emoji": "💀",
+     "nome": "Execuções",
+     "ganha": "Mais finalizações",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "animações (difícil)",
+     "voto": ""
+    },
+    {
+     "n": 17,
+     "emoji": "🌮",
+     "nome": "Taco Bônus",
+     "ganha": "Itens escondidos marcados",
+     "paga": "Menos exploração",
+     "status": "ideia",
+     "ref": "interface",
+     "voto": ""
+    },
+    {
+     "n": 18,
+     "emoji": "🔊",
+     "nome": "Volume das Vozes da Cabeça",
+     "ganha": "As duas vozes da cabeça do Deadpool mais altas",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "áudio",
+     "voto": ""
+    },
+    {
+     "n": 19,
+     "emoji": "🗡️",
+     "nome": "Sais Rápidos",
+     "ganha": "Sais mais rápidos",
+     "paga": "Menos dano",
+     "status": "ideia",
+     "ref": "armas",
+     "voto": ""
+    },
+    {
+     "n": 20,
+     "emoji": "🔨",
+     "nome": "Martelos Fortes",
+     "ganha": "Martelos com área maior",
+     "paga": "Mais lentos",
+     "status": "ideia",
+     "ref": "armas",
+     "voto": ""
+    },
+    {
+     "n": 21,
+     "emoji": "📈",
+     "nome": "Melhorias Baratas",
+     "ganha": "Tudo custa menos DP",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "economia",
+     "voto": ""
+    },
+    {
+     "n": 22,
+     "emoji": "🎭",
+     "nome": "Dificuldade Sob Medida",
+     "ganha": "Separar dano dado e tomado",
+     "paga": "Mais menus",
+     "status": "ideia",
+     "ref": "dificuldade",
+     "voto": ""
+    },
+    {
+     "n": 23,
+     "emoji": "🔁",
+     "nome": "Fases Repetíveis",
+     "ganha": "Rejogar fases com tudo liberado",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "scripts",
+     "voto": ""
+    },
+    {
+     "n": 24,
+     "emoji": "♾️",
+     "nome": "Vida Infinita",
+     "ganha": "Não morre",
+     "paga": "Trapaça pura",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    },
+    {
+     "n": 25,
+     "emoji": "💵",
+     "nome": "Pontos DP no Máximo",
+     "ganha": "Dinheiro cheio na hora",
+     "paga": "Tira a graça da economia",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    }
+   ],
+   "pacote": null,
+   "leva": 3
+  },
+  {
+   "id": "p4-space",
+   "nome": "A Space for the Unbound",
+   "emoji": "🌅",
+   "cor": "#c4673a",
+   "tid": "",
+   "resumo": "Aventura em pixel art numa Indonésia dos anos 90: escola, amor e a mente das pessoas. Você deu ★ e ♥.",
+   "dados": "Unity: textos, itens e eventos em arquivos de dados (muito texto — candidato forte a tradução).",
+   "plat": "ps4",
+   "mods": [
+    {
+     "n": 1,
+     "emoji": "🇧🇷",
+     "nome": "Tradução PT-BR",
+     "ganha": "O jogo em português",
+     "paga": "Trabalho médio (muito texto, pouco código)",
+     "status": "ideia",
+     "ref": "textos (Unity)",
+     "voto": ""
+    },
+    {
+     "n": 2,
+     "emoji": "🐈",
+     "nome": "Gatos Marcados",
+     "ganha": "Gatos para fazer carinho marcados no mapa",
+     "paga": "Menos exploração",
+     "status": "ideia",
+     "ref": "interface",
+     "voto": ""
+    },
+    {
+     "n": 3,
+     "emoji": "📜",
+     "nome": "Lista de Tarefas",
+     "ganha": "Diário mostra o que falta fazer",
+     "paga": "Menos mistério",
+     "status": "ideia",
+     "ref": "interface",
+     "voto": ""
+    },
+    {
+     "n": 4,
+     "emoji": "🏃",
+     "nome": "Andar Mais Rápido",
+     "ganha": "Correr mais rápido",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "jogador",
+     "voto": ""
+    },
+    {
+     "n": 5,
+     "emoji": "👊",
+     "nome": "Lutas Fáceis",
+     "ganha": "Minigames de luta com mais folga",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "minigames",
+     "voto": ""
+    },
+    {
+     "n": 6,
+     "emoji": "🧩",
+     "nome": "Dicas nos Quebra-cabeças",
+     "ganha": "Dica depois de um tempo parado",
+     "paga": "Menos desafio",
+     "status": "ideia",
+     "ref": "scripts",
+     "voto": ""
+    },
+    {
+     "n": 7,
+     "emoji": "🎨",
+     "nome": "Galeria Liberada",
+     "ganha": "Todas as imagens",
+     "paga": "Nada",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats ou save pronto",
+     "voto": ""
+    },
+    {
+     "n": 8,
+     "emoji": "🎵",
+     "nome": "Trilha Liberada",
+     "ganha": "Todas as músicas",
+     "paga": "Nada",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats ou save pronto",
+     "voto": ""
+    },
+    {
+     "n": 9,
+     "emoji": "🔤",
+     "nome": "Fonte Maior",
+     "ganha": "Texto maior",
+     "paga": "Menos texto por caixa",
+     "status": "ideia",
+     "ref": "fonte",
+     "voto": ""
+    },
+    {
+     "n": 10,
+     "emoji": "⏩",
+     "nome": "Diálogo Rápido",
+     "ganha": "Texto aparece mais rápido",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "opções",
+     "voto": ""
+    },
+    {
+     "n": 11,
+     "emoji": "🗺️",
+     "nome": "Mapa Completo",
+     "ganha": "Mapa da cidade completo",
+     "paga": "Menos exploração",
+     "status": "ideia",
+     "ref": "interface",
+     "voto": ""
+    },
+    {
+     "n": 12,
+     "emoji": "🎯",
+     "nome": "Minigames Fáceis",
+     "ganha": "Minigames (como o dos marimbondos) com mais folga",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "minigames",
+     "voto": ""
+    },
+    {
+     "n": 13,
+     "emoji": "💞",
+     "nome": "Mais Cenas do Casal",
+     "ganha": "Mais momentos com Raya",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "scripts (difícil)",
+     "voto": ""
+    },
+    {
+     "n": 14,
+     "emoji": "📸",
+     "nome": "Modo Foto",
+     "ganha": "Esconder a interface",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "interface",
+     "voto": ""
+    },
+    {
+     "n": 15,
+     "emoji": "🧠",
+     "nome": "Mergulho Explicado",
+     "ganha": "Antes de mergulhar na mente de alguém, um resumo",
+     "paga": "Menos surpresa",
+     "status": "ideia",
+     "ref": "textos",
+     "voto": ""
+    },
+    {
+     "n": 16,
+     "emoji": "🛒",
+     "nome": "Itens Marcados",
+     "ganha": "Itens úteis brilham",
+     "paga": "Menos exploração",
+     "status": "ideia",
+     "ref": "interface",
+     "voto": ""
+    },
+    {
+     "n": 17,
+     "emoji": "🔊",
+     "nome": "Sons do Bairro",
+     "ganha": "Mais sons ambiente",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "áudio",
+     "voto": ""
+    },
+    {
+     "n": 18,
+     "emoji": "🎚️",
+     "nome": "Modo História",
+     "ganha": "Pular minigames difíceis",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "scripts",
+     "voto": ""
+    },
+    {
+     "n": 19,
+     "emoji": "📖",
+     "nome": "Glossário Indonésio",
+     "ganha": "Explica palavras e comidas locais",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "textos",
+     "voto": ""
+    },
+    {
+     "n": 20,
+     "emoji": "⭐",
+     "nome": "Conquistas Visíveis",
+     "ganha": "Mostra o que falta para cada troféu",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "interface",
+     "voto": ""
+    },
+    {
+     "n": 21,
+     "emoji": "🐱",
+     "nome": "Gatos com Nome",
+     "ganha": "Cada gato com nome e história",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "textos",
+     "voto": ""
+    },
+    {
+     "n": 22,
+     "emoji": "🌧️",
+     "nome": "Tarde Eterna",
+     "ganha": "Céu do fim de tarde sempre",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "iluminação",
+     "voto": ""
+    },
+    {
+     "n": 23,
+     "emoji": "🔁",
+     "nome": "Capítulo Escolhido",
+     "ganha": "Escolher capítulo depois de terminar",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "scripts",
+     "voto": ""
+    },
+    {
+     "n": 24,
+     "emoji": "🔓",
+     "nome": "Tudo Liberado",
+     "ganha": "Capítulos e extras",
+     "paga": "Trapaça pura",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats ou save pronto",
+     "voto": ""
+    },
+    {
+     "n": 25,
+     "emoji": "🧹",
+     "nome": "Menos Idas e Voltas",
+     "ganha": "Atalhos entre lugares da cidade",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "mapa (difícil)",
+     "voto": ""
+    }
+   ],
+   "pacote": null,
+   "leva": 3
+  },
+  {
+   "id": "p4-dungenc",
+   "nome": "Dungeon Encounters",
+   "emoji": "🧭",
+   "cor": "#2f3a4f",
+   "tid": "",
+   "resumo": "RPG de masmorra minimalista da Square Enix: 100 andares, números e estratégia pura. Você deu ★ e ♥.",
+   "dados": "Unity: tabelas de inimigos, habilidades e andares (tudo número — ótimo para mod).",
+   "plat": "ps4",
+   "mods": [
+    {
+     "n": 1,
+     "emoji": "📈",
+     "nome": "XP Generosa",
+     "ganha": "XP +50%",
+     "paga": "Inimigos fortes aparecem mais cedo",
+     "status": "ideia",
+     "ref": "tabelas de inimigos",
+     "voto": ""
+    },
+    {
+     "n": 2,
+     "emoji": "💰",
+     "nome": "Ouro Farto",
+     "ganha": "Mais ouro",
+     "paga": "Lojas mais caras",
+     "status": "ideia",
+     "ref": "economia",
+     "voto": ""
+    },
+    {
+     "n": 3,
+     "emoji": "🗺️",
+     "nome": "Andares Revelados",
+     "ganha": "Mapas já revelados",
+     "paga": "Menos exploração",
+     "status": "ideia",
+     "ref": "andares",
+     "voto": ""
+    },
+    {
+     "n": 4,
+     "emoji": "🛡️",
+     "nome": "Armaduras Fortes",
+     "ganha": "Armaduras com +15% de proteção",
+     "paga": "Mais raras",
+     "status": "ideia",
+     "ref": "itens",
+     "voto": ""
+    },
+    {
+     "n": 5,
+     "emoji": "⚔️",
+     "nome": "Habilidades Baratas",
+     "ganha": "Aprender habilidades custa menos",
+     "paga": "Menos pontos por andar",
+     "status": "ideia",
+     "ref": "habilidades",
+     "voto": ""
+    },
+    {
+     "n": 6,
+     "emoji": "🎯",
+     "nome": "Encontros Menos",
+     "ganha": "Menos encontros aleatórios",
+     "paga": "Menos XP",
+     "status": "ideia",
+     "ref": "encontros",
+     "voto": ""
+    },
+    {
+     "n": 7,
+     "emoji": "🧙",
+     "nome": "Magia Forte",
+     "ganha": "Magias +20%",
+     "paga": "Inimigos resistem mais",
+     "status": "ideia",
+     "ref": "habilidades",
+     "voto": ""
+    },
+    {
+     "n": 8,
+     "emoji": "🧑‍🤝‍🧑",
+     "nome": "Mais Heróis",
+     "ganha": "Mais heróis para recrutar cedo",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "personagens",
+     "voto": ""
+    },
+    {
+     "n": 9,
+     "emoji": "🔁",
+     "nome": "Fuga Garantida",
+     "ganha": "Fugir sempre dá certo",
+     "paga": "Perde ouro ao fugir",
+     "status": "ideia",
+     "ref": "regras",
+     "voto": ""
+    },
+    {
+     "n": 10,
+     "emoji": "🗝️",
+     "nome": "Tesouros Melhores",
+     "ganha": "Baús com itens raros",
+     "paga": "Menos ouro",
+     "status": "ideia",
+     "ref": "saque",
+     "voto": ""
+    },
+    {
+     "n": 11,
+     "emoji": "🚶",
+     "nome": "Andar Rápido",
+     "ganha": "Movimento mais rápido",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "jogador",
+     "voto": ""
+    },
+    {
+     "n": 12,
+     "emoji": "❤️",
+     "nome": "Cura nos Pontos",
+     "ganha": "Pontos de cura curam tudo",
+     "paga": "São mais raros",
+     "status": "ideia",
+     "ref": "andares",
+     "voto": ""
+    },
+    {
+     "n": 13,
+     "emoji": "⚡",
+     "nome": "Velocidade Maior",
+     "ganha": "Heróis +2 de velocidade",
+     "paga": "Inimigos também",
+     "status": "ideia",
+     "ref": "stats",
+     "voto": ""
+    },
+    {
+     "n": 14,
+     "emoji": "🧭",
+     "nome": "Atalhos",
+     "ganha": "Mais atalhos entre andares",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "andares",
+     "voto": ""
+    },
+    {
+     "n": 15,
+     "emoji": "🎚️",
+     "nome": "Dificuldade Sob Medida",
+     "ganha": "Separar dano dado e tomado",
+     "paga": "Mais menus",
+     "status": "ideia",
+     "ref": "dificuldade",
+     "voto": ""
+    },
+    {
+     "n": 16,
+     "emoji": "👹",
+     "nome": "Chefes Opcionais Fortes",
+     "ganha": "Chefes secretos mais fortes",
+     "paga": "Dão mais",
+     "status": "ideia",
+     "ref": "inimigos",
+     "voto": ""
+    },
+    {
+     "n": 17,
+     "emoji": "🧪",
+     "nome": "Itens Melhores",
+     "ganha": "Itens consumíveis mais fortes",
+     "paga": "Mais caros",
+     "status": "ideia",
+     "ref": "itens",
+     "voto": ""
+    },
+    {
+     "n": 18,
+     "emoji": "📜",
+     "nome": "Bestiário Completo",
+     "ganha": "Números dos inimigos visíveis",
+     "paga": "Menos descoberta",
+     "status": "ideia",
+     "ref": "interface",
+     "voto": ""
+    },
+    {
+     "n": 19,
+     "emoji": "💤",
+     "nome": "Sem Perda ao Cair",
+     "ganha": "Herói caído volta com 1 de vida",
+     "paga": "Menos XP",
+     "status": "ideia",
+     "ref": "regras",
+     "voto": ""
+    },
+    {
+     "n": 20,
+     "emoji": "🔍",
+     "nome": "Habilidade de Busca",
+     "ganha": "Achar tesouros escondidos mais fácil",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "habilidades",
+     "voto": ""
+    },
+    {
+     "n": 21,
+     "emoji": "🎨",
+     "nome": "Tema de Cores",
+     "ganha": "Mais cores no mapa",
+     "paga": "Nada",
+     "status": "ideia",
+     "ref": "interface",
+     "voto": ""
+    },
+    {
+     "n": 22,
+     "emoji": "🔓",
+     "nome": "Habilidades Liberadas",
+     "ganha": "Todas as habilidades",
+     "paga": "Trapaça pura",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    },
+    {
+     "n": 23,
+     "emoji": "🏆",
+     "nome": "Andar 100 Fácil",
+     "ganha": "Últimos andares com menos inimigos",
+     "paga": "Menos XP",
+     "status": "ideia",
+     "ref": "andares",
+     "voto": ""
+    },
+    {
+     "n": 24,
+     "emoji": "♾️",
+     "nome": "Vida Infinita",
+     "ganha": "Não morre",
+     "paga": "Trapaça pura",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    },
+    {
+     "n": 25,
+     "emoji": "💵",
+     "nome": "Ouro no Máximo",
+     "ganha": "Dinheiro cheio na hora",
+     "paga": "Tira a graça da economia",
+     "status": "gh",
+     "ref": "GoldHEN › Cheats (costuma ter)",
+     "voto": ""
+    }
+   ],
+   "pacote": null,
+   "leva": 3
   }
  ]
 }
