@@ -5233,6 +5233,186 @@
      "status": "ideia",
      "ref": "nosso · .esp: script das pedras",
      "voto": "amei"
+    },
+    {
+     "n": 64,
+     "emoji": "🐲",
+     "nome": "Mour - Seguidor Meio-Dragão (dublado em PT-BR)",
+     "ganha": "Seguidor meio-dragão todo dublado, e esta versão já tem a voz em português do Brasil",
+     "paga": "TALVEZ · a versão PT-BR é para o Skyrim antigo (LE): converter para a Special Edition",
+     "status": "ideia",
+     "ref": "PC · Nexus Skyrim LE 76453 (versão PT-BR) · buscar o original \"Mour\"",
+     "voto": ""
+    },
+    {
+     "n": 65,
+     "emoji": "🎙️",
+     "nome": "Recorder - Seguidora",
+     "ganha": "Seguidora toda dublada e muito engraçada: comenta lugares, missões e o que você faz, com missão própria",
+     "paga": "SERVE NO SWITCH (sem SKSE) · fala em inglês (só o texto vira PT-BR)",
+     "status": "ideia",
+     "ref": "PC · Nexus SSE (buscar \"Recorder Follower\")",
+     "voto": ""
+    },
+    {
+     "n": 66,
+     "emoji": "🦊",
+     "nome": "Arissa - The Wandering Rogue",
+     "ganha": "Seguidora ladra toda dublada: a amizade cresce com o tempo, ela tem opinião sobre suas escolhas e chama você para roubos",
+     "paga": "TALVEZ · conferir que a versão SE não pede SKSE · fala em inglês",
+     "status": "ideia",
+     "ref": "PC · Nexus SSE (buscar \"Arissa\")",
+     "voto": ""
+    },
+    {
+     "n": 67,
+     "emoji": "🌸",
+     "nome": "Remiel - Seguidora",
+     "ganha": "Seguidora toda dublada com história própria e missão pessoal longa",
+     "paga": "TALVEZ · precisa testar no Switch · fala em inglês",
+     "status": "ideia",
+     "ref": "PC · Nexus SSE (buscar \"Remiel\")",
+     "voto": ""
+    },
+    {
+     "n": 68,
+     "emoji": "🐊",
+     "nome": "Xelzaz - Seguidor Argoniano",
+     "ganha": "Seguidor argoniano todo dublado, com comentários e missão própria",
+     "paga": "TALVEZ · precisa testar no Switch · fala em inglês",
+     "status": "ideia",
+     "ref": "PC · Nexus SSE (buscar \"Xelzaz\")",
+     "voto": ""
+    },
+    {
+     "n": 69,
+     "emoji": "🏡",
+     "nome": "Spouses Can Live Elsewhere",
+     "ganha": "O cônjuge muda para qualquer casa sua (inclusive as da Hearthfire) e mora lá com as crianças",
+     "paga": "SERVE NO SWITCH (sem SKSE) · pequeno",
+     "status": "ideia",
+     "ref": "PC · Nexus SSE (buscar \"Spouses Can Live Elsewhere\")",
+     "voto": ""
+    },
+    {
+     "n": 70,
+     "emoji": "👨‍👩‍👧",
+     "nome": "AFT - Amazing Follower Tweaks",
+     "ganha": "Levar vários seguidores juntos, mandar morar numa casa sua, trocar roupa deles e mais",
+     "paga": "TALVEZ · versão SE sem SKSE: conferir · não junta com outros gerenciadores de seguidor",
+     "status": "ideia",
+     "ref": "PC · Nexus SSE (buscar \"Amazing Follower Tweaks\")",
+     "voto": ""
+    },
+    {
+     "n": 71,
+     "emoji": "⛔",
+     "nome": "Nether's Follower Framework (NFF)",
+     "ganha": "O gerenciador de seguidores mais completo (e já tem tradução PT-BR)",
+     "paga": "NÃO SERVE NO SWITCH · PRECISA DE SKSE · usar o AFT no lugar",
+     "status": "ideia",
+     "ref": "PC · Nexus SSE (buscar \"Nethers Follower Framework\") · PT-BR: Nexus Skyrim 114909",
+     "voto": ""
+    },
+    {
+     "n": 72,
+     "emoji": "🌘",
+     "nome": "The Gray Cowl of Nocturnal",
+     "ganha": "Campanha grande de ladrão, toda dublada: o capuz cinza da Raposa Cinzenta de Oblivion volta a Skyrim",
+     "paga": "TALVEZ · precisa testar no Switch · fala em inglês",
+     "status": "ideia",
+     "ref": "PC · Nexus SSE (buscar \"Gray Cowl of Nocturnal\")",
+     "voto": ""
+    },
+    {
+     "n": 73,
+     "emoji": "🌕",
+     "nome": "Moon and Star",
+     "ganha": "Missão longa e dublada: você pode virar a reencarnação do herói de Morrowind",
+     "paga": "TALVEZ · precisa testar no Switch · fala em inglês",
+     "status": "ideia",
+     "ref": "PC · Nexus SSE (buscar \"Moon and Star\")",
+     "voto": ""
+    },
+    {
+     "n": 74,
+     "emoji": "🌑",
+     "nome": "Darkend",
+     "ganha": "Campanha enorme e dublada que leva a um reino daédrico novo, com muitas horas de missão",
+     "paga": "TALVEZ · pesada: testar sozinha",
+     "status": "ideia",
+     "ref": "PC · Nexus SSE (buscar \"Darkend\")",
+     "voto": ""
+    },
+    {
+     "n": 75,
+     "emoji": "🏯",
+     "nome": "Project AHO",
+     "ganha": "Expansão grande e dublada, com terra nova, personagens e chefes próprios",
+     "paga": "TALVEZ · terra nova: conferir memória do Switch",
+     "status": "ideia",
+     "ref": "PC · Nexus SSE (buscar \"Project AHO\")",
+     "voto": ""
+    },
+    {
+     "n": 76,
+     "emoji": "🏔️",
+     "nome": "Beyond Reach",
+     "ganha": "Terra nova ENORME (o reino de Arnima, em High Rock) com cidades, missões e facções",
+     "paga": "TALVEZ / PESADO · terra nova inteira: testar sozinha",
+     "status": "ideia",
+     "ref": "PC · Nexus SSE (buscar \"Beyond Reach\") · Arthmoor",
+     "voto": ""
+    },
+    {
+     "n": 77,
+     "emoji": "🏝️",
+     "nome": "Summerset Isle",
+     "ganha": "Terra nova grande (ilha dos altos-elfos) com dezenas de missões e uma guilda nova",
+     "paga": "TALVEZ / PESADO · conferir se há versão SE atual",
+     "status": "ideia",
+     "ref": "PC · Nexus SSE (buscar \"Summerset Isle\")",
+     "voto": ""
+    },
+    {
+     "n": 78,
+     "emoji": "🏰",
+     "nome": "Elysium Estate",
+     "ganha": "Casa enorme com tudo: quartos para filhos e seguidores, forja, alquimia, encantamento, jardim e mostruários",
+     "paga": "SERVE NO SWITCH (sem SKSE) · reduzir texturas para 1K",
+     "status": "ideia",
+     "ref": "PC · Nexus SSE (buscar \"Elysium Estate\")",
+     "voto": ""
+    },
+    {
+     "n": 79,
+     "emoji": "🧙",
+     "nome": "Triumvirate - Mage Archetypes",
+     "ganha": "Oito jeitos novos de ser mago (necromante, druida, bruxo de sangue...), cada um com poderes e magias próprias",
+     "paga": "TALVEZ · precisa testar no Switch · texto para traduzir",
+     "status": "ideia",
+     "ref": "PC · Nexus SSE (buscar \"Triumvirate\") · Enai Siaion",
+     "voto": ""
+    },
+    {
+     "n": 80,
+     "emoji": "📕",
+     "nome": "Necromantic Grimoire (Anniversary)",
+     "ganha": "Missão nova com um livro de necromancia: magias de invocar e de morto-vivo",
+     "paga": "Só se o NSP for a Anniversary · texto para traduzir",
+     "status": "ideia",
+     "ref": "Creation oficial · skyrim_aoc.ccc",
+     "voto": ""
+    },
+    {
+     "n": 81,
+     "emoji": "🗡️",
+     "nome": "Missões de Arma (Anniversary: Ruin's Edge, Arms of Chaos, Umbra)",
+     "ganha": "Três missões curtas, cada uma termina com uma arma única",
+     "paga": "Só se o NSP for a Anniversary · texto para traduzir",
+     "status": "ideia",
+     "ref": "Creation oficial · skyrim_aoc.ccc",
+     "voto": ""
     }
    ],
    "pacote": null,
@@ -5924,7 +6104,7 @@
      "paga": "Nada: é só conserto",
      "status": "nexus",
      "ref": "Nexus (PC): LE1 Community Patch — arquivos de dados, dá para trazer",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 2,
@@ -5934,7 +6114,7 @@
      "paga": "Alguns são de mods de fã (voz reaproveitada)",
      "status": "nexus",
      "ref": "Nexus (PC): mods de diálogo extra do LE — conferir um por um",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 3,
@@ -5944,7 +6124,7 @@
      "paga": "Perde a tensão do ciúme entre os interesses amorosos",
      "status": "ideia",
      "ref": "pacotes de conversa (condições de plot)",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 4,
@@ -5984,7 +6164,7 @@
      "paga": "Nada (só tira a chatice de vender lixo)",
      "status": "ideia",
      "ref": "BIOG_Inventory",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 8,
@@ -6074,7 +6254,7 @@
      "paga": "Nada",
      "status": "nexus",
      "ref": "Nexus (PC): pacotes de aparência do LE (texturas/malhas)",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 17,
@@ -6084,7 +6264,7 @@
      "paga": "Nada",
      "status": "ideia",
      "ref": "sons (ISACT/Wwise) — difícil",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 18,
@@ -6164,6 +6344,256 @@
      "paga": "Pode ter voz faltando",
      "status": "nexus",
      "ref": "Nexus (PC): restaurações de conteúdo cortado do LE",
+     "voto": "amei"
+    },
+    {
+     "n": 26,
+     "emoji": "💘",
+     "nome": "Same Gender Romance (LE1)",
+     "ganha": "Romance novo no ME1: Shepard homem pode namorar o Kaidan e Shepard mulher a Ashley (romance inteiro, do flerte à cena final)",
+     "paga": "Nada",
+     "status": "nexus",
+     "ref": "Nexus ME LE (buscar \"Same Gender Romance\", Rondeeno) · PS4: DÁ (condições de conversa)",
+     "voto": ""
+    },
+    {
+     "n": 27,
+     "emoji": "💞",
+     "nome": "Kaidan Gay Romance Restored (LE3)",
+     "ganha": "Romance do Kaidan com Shepard homem mais completo no ME3: falas que estavam mudas ganham voz e as cenas de romance ficam mais longas",
+     "paga": "Nada",
+     "status": "nexus",
+     "ref": "Nexus ME LE (buscar \"Kaidan Gay Romance Restored\") · PS4: TALVEZ (áudio e cenas)",
+     "voto": ""
+    },
+    {
+     "n": 28,
+     "emoji": "💋",
+     "nome": "More Gay Romances (LE2 e LE3)",
+     "ganha": "Dois romances novos para Shepard mulher: Miranda e Jack, nos dois jogos, com falas dubladas (que já existiam nos arquivos) e animações corrigidas",
+     "paga": "Mais texto para traduzir",
+     "status": "nexus",
+     "ref": "Nexus ME LE (buscar \"More Gay Romances\") · PS4: TALVEZ (cenas e áudio)",
+     "voto": ""
+    },
+    {
+     "n": 29,
+     "emoji": "😉",
+     "nome": "Flerte Escolhido (Kaidan e Ashley)",
+     "ganha": "No ME1 o romance com Kaidan ou Ashley só começa se você escolher flertar (nada de cair num romance sem querer)",
+     "paga": "Nada",
+     "status": "nexus",
+     "ref": "nexusmods.com/masseffectlegendaryedition/mods/564 · PS4: DÁ (condições de conversa)",
+     "voto": ""
+    },
+    {
+     "n": 30,
+     "emoji": "💌",
+     "nome": "Optional Flirting Mod (LE2)",
+     "ganha": "No ME2 fica claro qual fala é flerte: você conversa com todo mundo sem medo de entrar no romance errado",
+     "paga": "Nada",
+     "status": "nexus",
+     "ref": "Nexus ME LE (buscar \"Optional Flirting\") · PS4: DÁ (condições de conversa)",
+     "voto": ""
+    },
+    {
+     "n": 31,
+     "emoji": "🥂",
+     "nome": "Citadel Epilogue Mod",
+     "ganha": "Depois do final do ME3, uma despedida com o grupo inteiro e uma cena com o seu romance (se Shepard sobreviver)",
+     "paga": "Nada (você escolhe se quer ver)",
+     "status": "nexus",
+     "ref": "nexusmods.com/masseffectlegendaryedition/mods/1018 · PS4: TALVEZ (DLC de mod com cenas)",
+     "voto": ""
+    },
+    {
+     "n": 32,
+     "emoji": "🌅",
+     "nome": "Audemus' Happy Ending Mod (AHEM)",
+     "ganha": "Final feliz para o ME3: os Ceifadores caem sem sacrificar Shepard, os geth ou a EDI, e Shepard reencontra o romance (o herdeiro do MEHEM, que não existe para o LE)",
+     "paga": "Tira o peso do final original",
+     "status": "nexus",
+     "ref": "nexusmods.com/masseffectlegendaryedition/mods/323 · PS4: TALVEZ (troca cenas do final)",
+     "voto": ""
+    },
+    {
+     "n": 33,
+     "emoji": "💙",
+     "nome": "Liara no Grupo do ME2",
+     "ganha": "Depois do DLC do Shadow Broker, a Liara entra no seu grupo de combate e mora na Normandy do ME2 (companheira nova, com conversas)",
+     "paga": "Mais texto para traduzir",
+     "status": "nexus",
+     "ref": "Nexus ME LE (buscar \"Liara squadmate LE2\") · PS4: TALVEZ (DLC de mod)",
+     "voto": ""
+    },
+    {
+     "n": 34,
+     "emoji": "🦎",
+     "nome": "Thane e Kirrahe Sobrevivem",
+     "ganha": "Thane, o capitão Kirrahe e o conselheiro salariano podem sobreviver ao golpe na Cidadela (ME3) e seguem na história",
+     "paga": "Menos drama naquela cena",
+     "status": "nexus",
+     "ref": "nexusmods.com/masseffectlegendaryedition/mods/2188 · PS4: TALVEZ (cenas e condições)",
+     "voto": ""
+    },
+    {
+     "n": 35,
+     "emoji": "⚔️",
+     "nome": "Thane contra Kai Leng",
+     "ganha": "Thane enfrenta Kai Leng de verdade numa luta nova e pode sair vivo",
+     "paga": "Não junta com outros mods do Kai Leng",
+     "status": "nexus",
+     "ref": "nexusmods.com/masseffectlegendaryedition/mods/1282 · PS4: TALVEZ (cenas)",
+     "voto": ""
+    },
+    {
+     "n": 36,
+     "emoji": "🤖",
+     "nome": "Legion Vive e Mordin Vive (LE3)",
+     "ganha": "Legion e Mordin podem sobreviver às missões deles e ficam na Normandy do ME3 como tripulação (com conversas)",
+     "paga": "Não lutam no grupo (só tripulação)",
+     "status": "nexus",
+     "ref": "Nexus ME LE (buscar \"Legion Lives\" e \"Mordin Lives\") · PS4: TALVEZ (cenas e condições)",
+     "voto": ""
+    },
+    {
+     "n": 37,
+     "emoji": "🧡",
+     "nome": "Kelly Returns (LE3)",
+     "ganha": "Kelly Chambers, a secretária do ME2, pode ser recrutada de novo para a Normandy no ME3 (nas docas dos refugiados)",
+     "paga": "Pequeno: poucas cenas novas",
+     "status": "nexus",
+     "ref": "Nexus ME LE (buscar \"Kelly Returns\") · PS4: TALVEZ (DLC de mod)",
+     "voto": ""
+    },
+    {
+     "n": 38,
+     "emoji": "🎤",
+     "nome": "Emily Wong a Bordo (LE3)",
+     "ganha": "A repórter Emily Wong vira tripulante recrutável no ME3, com roupas e penteados extras",
+     "paga": "Pequeno",
+     "status": "nexus",
+     "ref": "Nexus ME LE (buscar \"Emily Wong LE3\") · PS4: TALVEZ (DLC de mod)",
+     "voto": ""
+    },
+    {
+     "n": 39,
+     "emoji": "🤐",
+     "nome": "Kai Leng Calado",
+     "ganha": "Kai Leng de máscara e sem falas: menos vilão irritante",
+     "paga": "Perde as falas dele",
+     "status": "nexus",
+     "ref": "nexusmods.com/masseffectlegendaryedition/mods/1038 · PS4: TALVEZ (malha nova)",
+     "voto": ""
+    },
+    {
+     "n": 40,
+     "emoji": "🌌",
+     "nome": "Expanded Galaxy Mod (EGM)",
+     "ganha": "EXPANSÃO GRANDE, a maior do ME3: missões novas pela galáxia, especialistas para recrutar, mais recursos de guerra, roupas para o grupo, Normandy com mais coisa e notícias da guerra",
+     "paga": "Mexe em muita coisa: pode brigar com outros mods",
+     "status": "nexus",
+     "ref": "nexusmods.com/masseffectlegendaryedition/mods/422 · PS4: TALVEZ (DLC de mod enorme)",
+     "voto": ""
+    },
+    {
+     "n": 41,
+     "emoji": "🏟️",
+     "nome": "Pinnacle Station (DLC de volta)",
+     "ganha": "DLC OFICIAL inteiro que ficou de fora do LE (ME1, ~2 h): estação de treino com desafios de combate, ranking e uma casa de prêmio",
+     "paga": "Nada (é conteúdo oficial de volta)",
+     "status": "nexus",
+     "ref": "nexusmods.com/masseffectlegendaryedition/mods/832 · ME3Tweaks · PS4: DIFÍCIL (mapas novos inteiros + DLC de mod do ME1)",
+     "voto": ""
+    },
+    {
+     "n": 42,
+     "emoji": "📬",
+     "nome": "Spectre Expansion Mod (LE2)",
+     "ganha": "Expansão média do ME2: o terminal de e-mails vira fonte de missões e notícias, e o mapa da galáxia ganha mais lugares",
+     "paga": "Mais texto para traduzir",
+     "status": "nexus",
+     "ref": "nexusmods.com/masseffectlegendaryedition/mods/1888 · PS4: TALVEZ (DLC de mod)",
+     "voto": ""
+    },
+    {
+     "n": 43,
+     "emoji": "🔭",
+     "nome": "Galáxia Expandida do ME1",
+     "ganha": "Expansão média do ME1: mapa da galáxia com mais lugares, história e conteúdo (mesma série do Spectre Expansion)",
+     "paga": "Mais texto para traduzir",
+     "status": "nexus",
+     "ref": "nexusmods.com/masseffectlegendaryedition/mods/2951 · PS4: TALVEZ (DLC de mod do ME1)",
+     "voto": ""
+    },
+    {
+     "n": 44,
+     "emoji": "🌍",
+     "nome": "Take Earth Back",
+     "ganha": "A missão final na Terra vira uma batalha bem maior: as tropas que você juntou aparecem lutando e há trechos novos",
+     "paga": "Final mais longo",
+     "status": "nexus",
+     "ref": "nexusmods.com/masseffectlegendaryedition/mods/16 · PS4: TALVEZ (DLC de mod)",
+     "voto": ""
+    },
+    {
+     "n": 45,
+     "emoji": "🔄",
+     "nome": "Project Variety (LE3)",
+     "ganha": "Revisão grande do ME3: roupas, aparências, cenas e continuidade das suas escolhas",
+     "paga": "Usar este OU o LE3 Diversification Project",
+     "status": "nexus",
+     "ref": "Nexus (buscar \"Project Variety\") · PS4: TALVEZ (muitos arquivos)",
+     "voto": ""
+    },
+    {
+     "n": 46,
+     "emoji": "👥",
+     "nome": "LE1 Diversification Project",
+     "ganha": "Cidadela e planetas do ME1 com gente mais variada (turianas, volus e elcor diferentes, rostos novos)",
+     "paga": "Nada",
+     "status": "nexus",
+     "ref": "nexusmods.com/masseffectlegendaryedition/mods/1172 · PS4: TALVEZ (malhas e texturas para converter)",
+     "voto": ""
+    },
+    {
+     "n": 47,
+     "emoji": "🎭",
+     "nome": "LE3 Diversification Project",
+     "ganha": "A mesma ideia no ME3: pessoas de fundo mais variadas",
+     "paga": "Não junta com o Project Variety",
+     "status": "nexus",
+     "ref": "Nexus ME LE (buscar \"LE3 Diversification Project\") · PS4: TALVEZ (malhas e texturas)",
+     "voto": ""
+    },
+    {
+     "n": 48,
+     "emoji": "👗",
+     "nome": "Squadmate Outfits (LE2)",
+     "ganha": "Mais roupas para o grupo do ME2 escolher",
+     "paga": "Nada",
+     "status": "nexus",
+     "ref": "nexusmods.com/masseffectlegendaryedition/mods/1837 · PS4: TALVEZ (malhas e texturas)",
+     "voto": ""
+    },
+    {
+     "n": 49,
+     "emoji": "🩹",
+     "nome": "LE3 Community Patch",
+     "ganha": "Centenas de erros do ME3 corrigidos, inclusive escolhas e romances que não passavam de um jogo para o outro",
+     "paga": "Nada: é só conserto",
+     "status": "nexus",
+     "ref": "nexusmods.com/masseffectlegendaryedition/mods/13 · PS4: DÁ (dados e texto)",
+     "voto": ""
+    },
+    {
+     "n": 50,
+     "emoji": "🩹",
+     "nome": "Unofficial LE2 Patch",
+     "ganha": "Erros do ME2 corrigidos (falas, missões, itens)",
+     "paga": "Nada: é só conserto",
+     "status": "nexus",
+     "ref": "nexusmods.com/masseffectlegendaryedition/mods/8 · PS4: DÁ (dados e texto)",
      "voto": ""
     }
    ],
@@ -8614,7 +9044,7 @@
      "paga": "Nada",
      "status": "ideia",
      "ref": "textos do celular",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 7,
@@ -10188,7 +10618,7 @@
      "paga": "Nada",
      "status": "ideia",
      "ref": "XP",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 6,
@@ -10238,7 +10668,7 @@
      "paga": "Menos exploração",
      "status": "ideia",
      "ref": "colecionáveis",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 11,
@@ -11488,7 +11918,7 @@
      "paga": "Combustível mais caro",
      "status": "ideia",
      "ref": "MBIN: tecnologia da nave",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 4,
@@ -11658,7 +12088,7 @@
      "paga": "Nada",
      "status": "ideia",
      "ref": "MBIN: palavras",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 21,
@@ -11668,7 +12098,7 @@
      "paga": "Fragatas se danificam mais",
      "status": "ideia",
      "ref": "MBIN: fragatas",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 22,
@@ -13356,7 +13786,7 @@
      "paga": "Nada",
      "status": "ideia",
      "ref": "poderes",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 6,
@@ -13376,7 +13806,7 @@
      "paga": "Nada",
      "status": "ideia",
      "ref": "áudio (difícil)",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 8,
@@ -13416,7 +13846,7 @@
      "paga": "Nada",
      "status": "ideia",
      "ref": "jogador",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 12,
@@ -13436,7 +13866,7 @@
      "paga": "Nada",
      "status": "gh",
      "ref": "GoldHEN › Cheats ou save pronto",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 14,
@@ -13466,7 +13896,7 @@
      "paga": "Nada",
      "status": "ideia",
      "ref": "animações (difícil)",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 17,
@@ -13476,7 +13906,7 @@
      "paga": "Menos exploração",
      "status": "ideia",
      "ref": "interface",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 18,
@@ -13516,7 +13946,7 @@
      "paga": "Nada",
      "status": "ideia",
      "ref": "economia",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 22,
@@ -15174,7 +15604,7 @@
      "paga": "IA expande mais",
      "status": "ideia",
      "ref": "common/planet_classes",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 3,
@@ -15234,7 +15664,7 @@
      "paga": "Nada",
      "status": "ideia",
      "ref": "common/ship_sizes",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 9,
@@ -15244,7 +15674,7 @@
      "paga": "Nada",
      "status": "ideia",
      "ref": "mapa",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 10,
@@ -15254,7 +15684,7 @@
      "paga": "Nada",
      "status": "nexus",
      "ref": "Steam Workshop (PC): mods de eventos (texto) — os simples dá para trazer",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 11,
@@ -15314,7 +15744,7 @@
      "paga": "Nada",
      "status": "ideia",
      "ref": "common/traditions",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 17,
@@ -15354,7 +15784,7 @@
      "paga": "Nada",
      "status": "nexus",
      "ref": "Workshop (PC): pacotes de retrato (imagens) — difícil no console",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 21,
@@ -15364,7 +15794,7 @@
      "paga": "Trapaça pura",
      "status": "gh",
      "ref": "GoldHEN › Cheats (costuma ter)",
-     "voto": ""
+     "voto": "sim"
     },
     {
      "n": 22,
@@ -15404,7 +15834,7 @@
      "paga": "Nada",
      "status": "ideia",
      "ref": "defines",
-     "voto": ""
+     "voto": "sim"
     }
    ],
    "pacote": null,
@@ -15428,7 +15858,7 @@
      "paga": "Nada",
      "status": "nexus",
      "ref": "Bethesda.net › Mods, dentro do jogo (PS4 aceita só mods sem arquivos novos; precisa de internet e conta Bethesda; tira os troféus)",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 2,
@@ -15438,7 +15868,7 @@
      "paga": "Facilita guardar tudo",
      "status": "nexus",
      "ref": "Bethesda.net › Mods, dentro do jogo (PS4 aceita só mods sem arquivos novos; precisa de internet e conta Bethesda; tira os troféus)",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 3,
@@ -15448,7 +15878,7 @@
      "paga": "Alguns sem voz nova",
      "status": "nexus",
      "ref": "Bethesda.net › Mods, dentro do jogo (PS4 aceita só mods sem arquivos novos; precisa de internet e conta Bethesda; tira os troféus)",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 4,
@@ -15458,7 +15888,7 @@
      "paga": "Sem falas novas",
      "status": "nexus",
      "ref": "Bethesda.net › Mods, dentro do jogo (PS4 aceita só mods sem arquivos novos; precisa de internet e conta Bethesda; tira os troféus)",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 5,
@@ -15478,7 +15908,7 @@
      "paga": "O PS4 pode engasgar",
      "status": "nexus",
      "ref": "Bethesda.net › Mods, dentro do jogo (PS4 aceita só mods sem arquivos novos; precisa de internet e conta Bethesda; tira os troféus)",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 7,
@@ -15498,7 +15928,7 @@
      "paga": "Nada",
      "status": "nexus",
      "ref": "Bethesda.net › Mods, dentro do jogo (PS4 aceita só mods sem arquivos novos; precisa de internet e conta Bethesda; tira os troféus)",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 9,
@@ -15518,7 +15948,7 @@
      "paga": "Nada",
      "status": "nexus",
      "ref": "Bethesda.net › Mods, dentro do jogo (PS4 aceita só mods sem arquivos novos; precisa de internet e conta Bethesda; tira os troféus)",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 11,
@@ -15528,7 +15958,7 @@
      "paga": "Nada",
      "status": "ideia",
      "ref": "plugin .esp meu (só com o que já existe no jogo)",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 12,
@@ -15548,7 +15978,7 @@
      "paga": "Itens vendem por menos",
      "status": "ideia",
      "ref": "plugin .esp",
-     "voto": ""
+     "voto": "amei+menos"
     },
     {
      "n": 14,
@@ -15578,7 +16008,7 @@
      "paga": "Nada",
      "status": "ideia",
      "ref": "plugin .esp",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 17,
@@ -15638,7 +16068,7 @@
      "paga": "Nada",
      "status": "ideia",
      "ref": "plugin .esp",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 23,
@@ -15648,7 +16078,7 @@
      "paga": "Trabalho grande",
      "status": "ideia",
      "ref": "strings (.strings) — a mesma ideia da aba Switch",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 24,
@@ -15692,7 +16122,7 @@
      "paga": "Muda o Guerreiro de vez",
      "status": "nexus",
      "ref": "nexusmods.com/dragonsdogma/mods/474",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 2,
@@ -15702,7 +16132,7 @@
      "paga": "Troca animações",
      "status": "nexus",
      "ref": "nexusmods.com/dragonsdogma/mods/602",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 3,
@@ -15712,7 +16142,7 @@
      "paga": "Nada",
      "status": "nexus",
      "ref": "nexusmods.com/dragonsdogma/mods/776",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 4,
@@ -15722,7 +16152,7 @@
      "paga": "Algumas fortes demais: escolher poucas",
      "status": "nexus",
      "ref": "nexusmods.com/dragonsdogma/mods/379",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 5,
@@ -15752,7 +16182,7 @@
      "paga": "Só para Ranger",
      "status": "nexus",
      "ref": "nexusmods.com/dragonsdogma/mods/608",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 8,
@@ -15762,7 +16192,7 @@
      "paga": "Só para Feiticeiro",
      "status": "nexus",
      "ref": "nexusmods.com/dragonsdogma/mods/533",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 9,
@@ -15792,7 +16222,7 @@
      "paga": "Mais fácil",
      "status": "nexus",
      "ref": "nexusmods.com/dragonsdogma/mods/371",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 12,
@@ -15822,7 +16252,7 @@
      "paga": "Arquivos grandes",
      "status": "nexus",
      "ref": "nexusmods.com/dragonsdogma/mods/108",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 15,
@@ -15842,7 +16272,7 @@
      "paga": "Nada",
      "status": "ideia",
      "ref": ".arc: tabelas do jogador",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 17,
@@ -15862,7 +16292,7 @@
      "paga": "Nada",
      "status": "ideia",
      "ref": ".arc: vocações",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 19,
@@ -15882,7 +16312,7 @@
      "paga": "Nada",
      "status": "ideia",
      "ref": "mesmos textos (GMD) da tradução do Switch",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 21,
@@ -15912,7 +16342,7 @@
      "paga": "Menos exploração",
      "status": "ideia",
      "ref": "mapa",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 24,
@@ -16026,7 +16456,7 @@
      "paga": "Nada",
      "status": "ideia",
      "ref": "param",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 9,
@@ -16156,7 +16586,7 @@
      "paga": "Nada",
      "status": "nexus",
      "ref": "O Remastered já roda a 60 quadros no PS4 — nada a fazer",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 22,
@@ -16484,7 +16914,7 @@
      "paga": "Nada",
      "status": "achado",
      "ref": "JÁ FEITO no Switch: receita coveiro_incansavel.txt",
-     "voto": ""
+     "voto": "amei"
     },
     {
      "n": 2,
