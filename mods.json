@@ -14060,6 +14060,96 @@
     },
     {
      "n": 33,
+     "emoji": "💃",
+     "nome": "Lady Deadpool",
+     "ganha": "A Lady Deadpool entra no lugar da Vampira (Rogue)",
+     "paga": "Perde a Vampira",
+     "status": "nexus",
+     "ref": "Nexus (PC): Lady Deadpool mod (troca o modelo) — PS4: DIFÍCIL",
+     "voto": ""
+    },
+    {
+     "n": 34,
+     "emoji": "🕷️",
+     "nome": "Agente Venom",
+     "ganha": "Transforma o jogo em \"Agente Venom: O Jogo\" (visual do herói trocado)",
+     "paga": "Deixa de ser o Deadpool",
+     "status": "nexus",
+     "ref": "Nexus (PC): Agent Venom overhaul — modelo + texturas; PS4: DIFÍCIL",
+     "voto": ""
+    },
+    {
+     "n": 35,
+     "emoji": "🖤",
+     "nome": "Roupa Venom",
+     "ganha": "Uniforme preto no estilo Venom",
+     "paga": "Nada",
+     "status": "nexus",
+     "ref": "Nexus (PC): Venom-style skin — textura; PS4: TALVEZ",
+     "voto": ""
+    },
+    {
+     "n": 36,
+     "emoji": "🐺",
+     "nome": "Roupa Deadpool & Wolverine",
+     "ganha": "Uniforme do filme Deadpool & Wolverine",
+     "paga": "Nada",
+     "status": "nexus",
+     "ref": "Nexus (PC): Deadpool x Wolverine retexture — textura; PS4: TALVEZ",
+     "voto": ""
+    },
+    {
+     "n": 37,
+     "emoji": "🎟️",
+     "nome": "Roupas dos Filmes 2016–2024",
+     "ganha": "Uniformes dos três filmes",
+     "paga": "Nada",
+     "status": "nexus",
+     "ref": "Nexus (PC): DEADPOOL 2016-2024 — texturas; PS4: TALVEZ",
+     "voto": ""
+    },
+    {
+     "n": 38,
+     "emoji": "🧪",
+     "nome": "Deadpool da Pré-Estreia",
+     "ganha": "Visual antigo do Deadpool, de antes do lançamento do jogo",
+     "paga": "Nada",
+     "status": "nexus",
+     "ref": "Nexus (PC): Pre-Release Deadpool — PS4: TALVEZ",
+     "voto": ""
+    },
+    {
+     "n": 39,
+     "emoji": "🧹",
+     "nome": "Tela Limpa",
+     "ganha": "Desliga o painel (HUD), a névoa e efeitos de combate: bom para fotos e mais imersão",
+     "paga": "Sem vida/munição na tela",
+     "status": "nexus",
+     "ref": "Nexus (PC): No-HUD-No-Effects / Toggle Fog / Combat FX — PS4: TALVEZ (config do motor)",
+     "voto": ""
+    },
+    {
+     "n": 40,
+     "emoji": "📦",
+     "nome": "Pacote de Texturas",
+     "ganha": "Várias texturas do jogo refeitas",
+     "paga": "Nada",
+     "status": "nexus",
+     "ref": "Nexus (PC): Deadpool Texmod Pack — PS4: TALVEZ (converter cada imagem)",
+     "voto": ""
+    },
+    {
+     "n": 41,
+     "emoji": "🌈",
+     "nome": "Imagem Melhor (ReShade)",
+     "ganha": "Cores e iluminação melhores",
+     "paga": "Nada",
+     "status": "nexus",
+     "ref": "Nexus (PC): Better Deadpool / RTGI ReShade — NÃO SERVE no PS4 (ReShade é programa de PC)",
+     "voto": ""
+    },
+    {
+     "n": 42,
      "emoji": "♾️",
      "nome": "Vida Infinita",
      "ganha": "Não morre",
@@ -14069,7 +14159,7 @@
      "voto": ""
     },
     {
-     "n": 34,
+     "n": 43,
      "emoji": "💵",
      "nome": "Pontos DP no Máximo",
      "ganha": "Dinheiro cheio na hora",
